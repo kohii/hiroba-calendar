@@ -65,8 +65,10 @@
       "nameJa": "きた",
       "address": "北区宮原町3-432-2 岸ビル201",
       "phone": "048-662-0022",
-      "websiteUrl": "https://www.city.saitama.lg.jp/kosodate/map/category11/",
+      "websiteUrl": "https://kodomo-bunka.jp/support/",
       "closedDays": "第2・第4水曜日",
+      "scheduleType": "image",
+      "scheduleNotes": "Schedule displayed as images on website",
       "regularHours": {
         "decision": "unknown",
         "sourceUrl": "https://kodomo-bunka.jp/support/",
@@ -82,6 +84,8 @@
       "phone": "048-649-3030",
       "websiteUrl": "https://www.wakaba-asunaro.jp/omiya",
       "closedDays": "第1・第3月曜日",
+      "scheduleType": "pdf",
+      "scheduleUrlPattern": "https://www.wakaba-asunaro.jp/library/6662c3046985d13334e93bf0/",
       "regularHours": {
         "decision": "fill",
         "sourceUrl": "https://www.wakaba-asunaro.jp/omiya",
@@ -145,8 +149,10 @@
       "nameJa": "よの",
       "address": "中央区本町東3-5-23 与野本町小学校複合施設いーよの2階",
       "phone": "048-840-1788",
-      "websiteUrl": "https://www.city.saitama.lg.jp/kosodate/map/category11/",
+      "websiteUrl": "https://www.himawarikkoland.com/yono",
       "closedDays": "第2・第4火曜日",
+      "scheduleType": "pdf",
+      "scheduleUrlPattern": "https://www.himawarikkoland.com/yono{YYYYMM}",
       "regularHours": {
         "decision": "fill",
         "sourceUrl": "https://www.himawarikkoland.com/yono",
@@ -198,8 +204,10 @@
       "nameJa": "さくら",
       "address": "桜区栄和6-9-4",
       "phone": "048-859-3031",
-      "websiteUrl": "http://www.ichiju-fukushi.or.jp/sakura.html",
+      "websiteUrl": "http://www.ichiju-fukushi.or.jp/sakuraSch_next.html",
       "closedDays": "第1・第3火曜日",
+      "scheduleType": "not_found",
+      "scheduleNotes": "Schedule not available online - contact center directly",
       "regularHours": {
         "decision": "unknown",
         "sourceUrl": "http://www.ichiju-fukushi.or.jp/sakuraSch_next.html",
@@ -267,8 +275,10 @@
       "nameJa": "みなみ",
       "address": "南区別所7-20-1 サウスピア1階",
       "phone": "048-844-7223",
-      "websiteUrl": "https://www.city.saitama.lg.jp/kosodate/map/category11/",
+      "websiteUrl": "https://www.urawanyuyouji.com/minami/",
       "closedDays": "第2・第4月曜日",
+      "scheduleType": "pdf",
+      "scheduleUrlPattern": "https://www.urawanyuyouji.com/admin/wp-content/uploads/{YYYY}/{MM}/{YYYYMM}_minami.pdf",
       "regularHours": {
         "decision": "fill",
         "sourceUrl": "https://www.urawanyuyouji.com/minami/",
@@ -323,6 +333,8 @@
       "phone": "048-874-7388",
       "websiteUrl": "https://www.instagram.com/shiencenter_midori/",
       "closedDays": "第2・第4水曜日",
+      "scheduleType": "instagram",
+      "scheduleNotes": "Schedule posted on Instagram - requires manual check",
       "regularHours": {
         "decision": "unknown",
         "sourceUrl": "https://www.instagram.com/shiencenter_midori/",
@@ -336,8 +348,10 @@
       "nameJa": "いわつき",
       "address": "岩槻区本町3-1-1 WATSU西館4階",
       "phone": "048-790-0020",
-      "websiteUrl": "https://www.city.saitama.lg.jp/kosodate/map/category11/",
+      "websiteUrl": "https://kawai-daynursery.jp/shiencenter",
       "closedDays": "第2火曜日・WATSU西館休館日",
+      "scheduleType": "pdf",
+      "scheduleUrlPattern": "https://kawai-daynursery.jp/wp-content/uploads/{YYYY}/{MM}/hina-{YYYYMM}.pdf",
       "regularHours": {
         "decision": "unknown",
         "sourceUrl": "https://kawai-daynursery.jp/shiencenter",
@@ -354,7 +368,7 @@
       "websiteUrl": "https://seiga.or.jp/support/",
       "closedDays": "金曜日、祝祭日等休園日、園行事",
       "scheduleType": "pdf",
-      "scheduleNotes": "桜区。子育て支援センター（保育施設併設型）。おたより一覧は https://seiga.or.jp/square/ 。2026-10-25時点で11月号は無い。支援直通は070-1466-8459。",
+      "scheduleNotes": "桜区。子育て支援センター（保育施設併設型）。おたより一覧は https://seiga.or.jp/square/ 。支援直通は070-1466-8459。",
       "regularHours": {
         "decision": "unknown",
         "sourceUrl": "https://seiga.or.jp/wp-content/uploads/e26b4cee4f29eca0566d678a5008904b-1.pdf",
@@ -371,12 +385,59 @@
       "websiteUrl": "https://hinadori.ed.jp/category/support/",
       "closedDays": "OPEN印のない日",
       "scheduleType": "pdf",
-      "scheduleNotes": "桜区。認定こども園の子育て支援ROOM。市の保育施設併設型一覧には無く、市の施設ページは認定こども園 https://www.city.saitama.lg.jp/kosodate/map/category18/p105886.html 。与野ひなどり保育園（中央区本町西2-1-11）とは別。おたよりは https://hinadori.ed.jp/category/support/ 。2026-10-25時点で11月号は無い。",
+      "scheduleNotes": "桜区。認定こども園の子育て支援ROOM。市の保育施設併設型一覧には無く、市の施設ページは認定こども園 https://www.city.saitama.lg.jp/kosodate/map/category18/p105886.html 。与野ひなどり保育園（中央区本町西2-1-11）とは別。おたよりは https://hinadori.ed.jp/category/support/ 。2026-10-29時点で11月号は無い。",
       "regularHours": {
         "decision": "unknown",
         "sourceUrl": "https://hinadori.ed.jp/wp-content/uploads/2026/09/9e44390e5305308ee6397861405a8985.pdf",
         "quote": "予約制 OPEN 印 利用時間 9：00 ～12：20",
         "decisionNote": "10月号はOPEN印の日だけ予約制で開室する。印の無い日は埋めない。同じ予定表のひばり、見学会、入園説明会はOPEN印ではないので抽出しない。"
+      }
+    },
+    {
+      "id": "ipalette",
+      "name": "I-Palette",
+      "nameJa": "さいたま市子ども家庭総合センター あいぱれっと",
+      "address": "浦和区上木崎4-4-10",
+      "phone": "048-829-7043",
+      "websiteUrl": "https://www.i-palette.com/",
+      "closedDays": "毎週水曜日、年末年始",
+      "scheduleType": "pdf",
+      "scheduleUrlPattern": "https://www.i-palette.com/wp/wp-content/uploads/{YYYY}/{MM}/{YYYY}-{nextMM}-i-palette-news.pdf",
+      "scheduleNotes": "さいたま市子ども家庭総合センター。1階のぱれっとひろば（乳幼児の遊び場）が対象。月刊NEWS（前月25日頃公開）と個別イベントページから情報を取得。",
+      "regularHours": {
+        "decision": "fill",
+        "sourceUrl": "https://www.i-palette.com/about.html",
+        "quote": "ぱれっとひろば 利用時間：9:00～20:00 休館日：毎週水曜日（祝日の場合その翌平日） 年末年始（12月29日～1月3日まで）。令和8年8月17日（月）から、12時ー13時もご利用になれます。",
+        "decisionNote": "2026年8月17日以降、ぱれっとひろばは9:00-20:00の連続開室。11月は8/17以降なので連続時間帯。予約不要。水曜が祝日の場合は開館、翌平日が休館。12/29-1/3休館。予定表の空欄日にひろば行を足す。ほっぺっぺひろばなどの特別イベントは別途抽出。",
+        "title": "ぱれっとひろば",
+        "targetAge": "乳幼児親子",
+        "hoursQuote": "9:00～20:00",
+        "windows": [
+          {
+            "start": "09:00",
+            "end": "20:00"
+          }
+        ],
+        "openWeekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closed": [
+          {
+            "kind": "weekday-unless-holiday",
+            "weekday": 3
+          },
+          {
+            "kind": "month-day-range",
+            "from": "12-29",
+            "to": "01-03"
+          }
+        ]
       }
     }
   ],
@@ -1600,6 +1661,877 @@
         }
       ],
       "extractedAt": "2026-10-29T12:29:27.813Z"
+    },
+    {
+      "id": "omiya-2026-12",
+      "centerId": "omiya",
+      "month": "2026-12",
+      "pdfUrl": "https://www.wakaba-asunaro.jp/library/6662c3046985d13334e93bf0/6afd4b24864e3e328bdfe6ab.pdf",
+      "fetchedAt": "2026-11-21T13:00:00Z",
+      "sha256": "d82b8c922539137598be2a0a75bce0e07ce02b792062b4d6d20fd7dd19684884",
+      "closures": [
+        {
+          "date": "2026-12-07",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-08",
+          "scope": "am",
+          "quote": "<午前>むし歯予防教室・お申込み済の方"
+        },
+        {
+          "date": "2026-12-11",
+          "scope": "am",
+          "quote": "<午前>★ゴスペルコンサート 11:00予約制"
+        },
+        {
+          "date": "2026-12-13",
+          "scope": "am",
+          "quote": "<午前>★うたのコンサート10:30予約制"
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "pm",
+          "quote": "★保健師さんとお話 予約制"
+        },
+        {
+          "date": "2026-12-21",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "all-day",
+          "quote": "★すくすく測定 予約制"
+        },
+        {
+          "date": "2026-12-24",
+          "scope": "all-day",
+          "quote": "★すくすく測定 予約制"
+        },
+        {
+          "date": "2026-12-28",
+          "scope": "pm",
+          "quote": "<午前> ★オンライン<午後>予約制"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+        }
+      ],
+      "extractedAt": "2026-11-21T13:45:49.103Z"
+    },
+    {
+      "id": "iwatsuki-2026-12",
+      "centerId": "iwatsuki",
+      "month": "2026-12",
+      "pdfUrl": "https://kawai-daynursery.jp/wp-content/uploads/2026/11/hina-202612.pdf",
+      "fetchedAt": "2026-11-21T13:00:00Z",
+      "sha256": "bf427bfbc927feb6433451d343d6c2ceee724adc9be5119327bdc2783a2b33e4",
+      "closures": [
+        {
+          "date": "2026-12-08",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-12",
+          "scope": "pm",
+          "quote": "イベント準備のため午後は休館になります"
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "休館日"
+        }
+      ],
+      "extractedAt": "2026-11-21T13:37:56.300Z"
+    },
+    {
+      "id": "yono-2026-12",
+      "centerId": "yono",
+      "month": "2026-12",
+      "pdfUrl": "https://www.himawarikkoland.com/library/67e0faf1ee78e14239888cb6/6afe4c65f8fb6145d1b3f50b.pdf",
+      "fetchedAt": "2026-11-21T13:00:00Z",
+      "sha256": "3dae29c97b0dd7158187a5ceea30c7fa0c916d589bdf50c9a63de8642ace56ba",
+      "closures": [
+        {
+          "date": "2026-12-07",
+          "scope": "am",
+          "quote": "★午前はお申込者のみとなります。"
+        },
+        {
+          "date": "2026-12-08",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-19",
+          "scope": "am",
+          "quote": "★午前はお申込者のみとなります。"
+        },
+        {
+          "date": "2026-12-20",
+          "scope": "am",
+          "quote": "★午前はお申込者のみとなります。"
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "am",
+          "quote": "★午前はお申込者のみとなります。"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "12月29日(火)～1月3日(日)休館"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "12月29日(火)～1月3日(日)休館"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "12月29日(火)～1月3日(日)休館"
+        }
+      ],
+      "extractedAt": "2026-11-21T13:37:56.381Z"
+    },
+    {
+      "id": "minami-2026-12",
+      "centerId": "minami",
+      "month": "2026-12",
+      "pdfUrl": "https://www.urawanyuyouji.com/admin/wp-content/uploads/2026/11/202612_minami.pdf",
+      "fetchedAt": "2026-11-21T13:00:00Z",
+      "sha256": "f3149af82fcf887e5482459ade4155250e797a71e16a536598ef7cbdf4d6c1b9",
+      "closures": [
+        {
+          "date": "2026-12-03",
+          "scope": "am",
+          "quote": "11:00～にこにこ広場"
+        },
+        {
+          "date": "2026-12-07",
+          "scope": "am",
+          "quote": "午前行事のみ"
+        },
+        {
+          "date": "2026-12-08",
+          "scope": "am",
+          "quote": "午前0歳専用"
+        },
+        {
+          "date": "2026-12-09",
+          "scope": "all-day",
+          "quote": "終日測定のみ"
+        },
+        {
+          "date": "2026-12-11",
+          "scope": "am",
+          "quote": "午前1歳専用"
+        },
+        {
+          "date": "2026-12-13",
+          "scope": "am",
+          "quote": "午前行事のみ"
+        },
+        {
+          "date": "2026-12-14",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2026-12-16",
+          "scope": "all-day",
+          "quote": "終日測定のみ"
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "am",
+          "quote": "11:00～にこにこ広場"
+        },
+        {
+          "date": "2026-12-20",
+          "scope": "am",
+          "quote": "午前行事のみ"
+        },
+        {
+          "date": "2026-12-21",
+          "scope": "am",
+          "quote": "午前2歳専用"
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "pm",
+          "quote": "午後行事のみ"
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "all-day",
+          "quote": "終日測定のみ"
+        },
+        {
+          "date": "2026-12-25",
+          "scope": "pm",
+          "quote": "午後行事のみ"
+        },
+        {
+          "date": "2026-12-28",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "年末年始休館（12/29～1/3）"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "年末年始休館（12/29～1/3）"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "年末年始休館（12/29～1/3）"
+        }
+      ],
+      "extractedAt": "2026-11-22T06:08:07.967Z"
+    },
+    {
+      "id": "urawa-2026-12",
+      "centerId": "urawa",
+      "month": "2026-12",
+      "pdfUrl": "https://www.urawanyuyouji.com/admin/wp-content/uploads/2026/11/202612_urawa.pdf",
+      "fetchedAt": "2026-11-21T13:00:00Z",
+      "sha256": "7dc2fadde1008b6e7cc2f2b69fda9fc2ffbab68a850660b8216d59d2aff29e03",
+      "closures": [
+        {
+          "date": "2026-12-01",
+          "scope": "all-day",
+          "quote": "終日 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-02",
+          "scope": "all-day",
+          "quote": "終日 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-03",
+          "scope": "all-day",
+          "quote": "終日 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-08",
+          "scope": "am",
+          "quote": "《午前》1・2歳児専用広場"
+        },
+        {
+          "date": "2026-12-09",
+          "scope": "pm",
+          "quote": "《午後》0歳児専用広場"
+        },
+        {
+          "date": "2026-12-13",
+          "scope": "am",
+          "quote": "午前 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-14",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2026-12-16",
+          "scope": "pm",
+          "quote": "午後 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "am",
+          "quote": "午前 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-20",
+          "scope": "am",
+          "quote": "午前 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "am",
+          "quote": "《午前》1・2歳児専用広場"
+        },
+        {
+          "date": "2026-12-25",
+          "scope": "pm",
+          "quote": "午後 にこにこ広場 お休み"
+        },
+        {
+          "date": "2026-12-28",
+          "scope": "all-day",
+          "quote": "年末年始休館"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "年末年始休館"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "年末年始休館"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "年末年始休館"
+        }
+      ],
+      "extractedAt": "2026-11-21T13:45:49.029Z"
+    },
+    {
+      "id": "hinadori-2026-11",
+      "centerId": "hinadori",
+      "month": "2026-11",
+      "pdfUrl": "https://hinadori.ed.jp/wp-content/uploads/2026/10/1b5cb02dfc41bd9e51291714843efc4b.pdf",
+      "fetchedAt": "2026-11-21T13:00:00Z",
+      "sha256": "eb245165ae4eab70ff22a43ed0ac5c5f11343756ffea5d531ca195300c488bb5",
+      "closures": [
+        {
+          "date": "2026-11-03",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-07",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-08",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-11",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-13",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-14",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-15",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-16",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-17",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-21",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-22",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-23",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-28",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-29",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-11-30",
+          "scope": "all-day",
+          "quote": "休"
+        }
+      ],
+      "extractedAt": "2026-11-21T13:45:49.171Z"
+    },
+    {
+      "id": "ipalette-2026-11",
+      "centerId": "ipalette",
+      "month": "2026-11",
+      "pdfUrl": "https://www.i-palette.com/wp/wp-content/uploads/2026/10/2026-11-i-palette-news.pdf",
+      "fetchedAt": "2026-11-23T23:28:34.732Z",
+      "sha256": "7ce6217235805171ca3edbcbac466ba639a245c4b51de0d024db83288b144629",
+      "closures": [],
+      "extractedAt": "2026-11-23T23:45:52.632Z"
+    },
+    {
+      "id": "hinadori-2026-12",
+      "centerId": "hinadori",
+      "month": "2026-12",
+      "pdfUrl": "https://hinadori.ed.jp/wp-content/uploads/2026/11/ec68091b8c125f0b05b137dcb611a3da.pdf",
+      "fetchedAt": "2026-11-27T01:22:10Z",
+      "sha256": "6146f91b590c7bb4a747e23d3bfe65cd45386a88cfe57af1d96e4d43568ec03c",
+      "closures": [
+        {
+          "date": "2026-12-03",
+          "scope": "all-day",
+          "quote": "ひばり"
+        },
+        {
+          "date": "2026-12-05",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-06",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-07",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-10",
+          "scope": "all-day",
+          "quote": "ひばり"
+        },
+        {
+          "date": "2026-12-12",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-13",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-14",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "all-day",
+          "quote": "ひばり"
+        },
+        {
+          "date": "2026-12-19",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-20",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-21",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-26",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-27",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-28",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "休"
+        }
+      ],
+      "extractedAt": "2026-11-27T01:35:14.853Z"
+    },
+    {
+      "id": "seiga-2026-12",
+      "centerId": "seiga",
+      "month": "2026-12",
+      "pdfUrl": "https://seiga.or.jp/square/せいがのひろば12月号-6/",
+      "fetchedAt": "2026-11-27T01:22:10Z",
+      "sha256": "61811ff8d7c3d6bd3d6b51934032b529514a06c8f44f3d1da0e376185d0b3ffb",
+      "closures": [
+        {
+          "date": "2026-12-04",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-05",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-06",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-11",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-13",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-18",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-20",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-25",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-27",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "休"
+        }
+      ],
+      "extractedAt": "2026-11-27T01:35:15.426Z"
+    },
+    {
+      "id": "ipalette-2026-12",
+      "centerId": "ipalette",
+      "month": "2026-12",
+      "pdfUrl": "https://www.i-palette.com/wp/wp-content/uploads/2026/11/2026-12-i-palette-news.pdf",
+      "fetchedAt": "2026-11-27T01:22:10Z",
+      "sha256": "4a98a69bc4f7bbabba1fd3ba01d3536e24fe4c03640f079c49b1590ef18ed4c6",
+      "closures": [
+        {
+          "date": "2026-12-02",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-09",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-16",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "休館日"
+        }
+      ],
+      "extractedAt": "2026-11-27T01:35:16.561Z"
+    },
+    {
+      "id": "nishi-2026-12",
+      "centerId": "nishi",
+      "month": "2026-12",
+      "pdfUrl": "https://seisinkai.ed.jp/wp-content/uploads/2026/11/令和8年度12月カレンダー.pdf",
+      "fetchedAt": "2026-11-27T01:22:10Z",
+      "sha256": "7f170832ea3b1f101fff2a684774cfc4a62abe7ad8fc0404ea19033ee0074beb",
+      "closures": [
+        {
+          "date": "2026-12-02",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 身体測定 ※バスタオル持参 13:00～16:00"
+        },
+        {
+          "date": "2026-12-03",
+          "scope": "all-day",
+          "quote": "閉室日"
+        },
+        {
+          "date": "2026-12-04",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
+        },
+        {
+          "date": "2026-12-07",
+          "scope": "pm",
+          "quote": "クリスマス会準備・職員会議のため閉室"
+        },
+        {
+          "date": "2026-12-08",
+          "scope": "am",
+          "quote": "クリスマス会 Ⅰ部10:00入室 10:15～11:30"
+        },
+        {
+          "date": "2026-12-08",
+          "scope": "pm",
+          "quote": "クリスマス会 Ⅱ部13:15入室 13:30～14:45"
+        },
+        {
+          "date": "2026-12-09",
+          "scope": "am",
+          "quote": "英語であそぼ！ 10:00～12:00 ※10:15 開始 ※年齢制限なし"
+        },
+        {
+          "date": "2026-12-10",
+          "scope": "am",
+          "quote": "もぐもぐ教室 離乳食・材料費徴収 (食器・食具持参) 10:30～11:30 ※10:15入室"
+        },
+        {
+          "date": "2026-12-10",
+          "scope": "pm",
+          "quote": "みんなのひろば 13:30～16:00"
+        },
+        {
+          "date": "2026-12-11",
+          "scope": "pm",
+          "quote": "わらべうたベビーマッサージ 対象：2か月～歩行開始前まで 13:00～16:00 ※13:15開始"
+        },
+        {
+          "date": "2026-12-14",
+          "scope": "am",
+          "quote": "12月生まれのお誕生日会🍰＆ハーフバースデー 10:00～11:30 ※10:15開始"
+        },
+        {
+          "date": "2026-12-14",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "am",
+          "quote": "英語で楽しくリトミック♪ 10:00～12:00 ※10:15開始 ★対象：6か月以上"
+        },
+        {
+          "date": "2026-12-16",
+          "scope": "am",
+          "quote": "人形劇 クリスマスバージョン 10:00～11:30 ※10:15開始"
+        },
+        {
+          "date": "2026-12-16",
+          "scope": "pm",
+          "quote": "1歳児ランド 1歳以上～2歳未満 13:00～16:00"
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "all-day",
+          "quote": "閉室日"
+        },
+        {
+          "date": "2026-12-18",
+          "scope": "pm",
+          "quote": "ももちゃんタイム ママのストレッチ 13:00～16:00 ※13:15開始"
+        },
+        {
+          "date": "2026-12-20",
+          "scope": "am",
+          "quote": "パパサンデーイベント「もっと、子どもと仲良く遊ぶ方法」講座 10:00～12:00 ※10:15開始"
+        },
+        {
+          "date": "2026-12-21",
+          "scope": "am",
+          "quote": "ケンちゃんじいちゃんと福話来さん 10:00～12:00 ※10：15開始 オンラインあり"
+        },
+        {
+          "date": "2026-12-21",
+          "scope": "pm",
+          "quote": "ももちゃんタイム ねんねのあかちゃん∔ピヨピヨランド 13:00～16:00 ※13:15開始"
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "am",
+          "quote": "22.AM🚙×1～4 歯科衛生士講座 シリーズⅠ「むし歯のはなし」 10:00～12:00 ※10:15開始"
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "pm",
+          "quote": "ももちゃんタイム『あかちゃんの発達講座Ⅱ』対象：あんよの前まで 13:00～16:00 ※13：15開始"
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "am",
+          "quote": "23.🚙AM×1～3 作って遊ぼう！『手型アート クリスマス飾り』★1歳3か月以上 10:00～12:00 ※10:15開始"
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄『手型アート クリスマス飾り』13:30～16:00 ※13:45開始"
+        },
+        {
+          "date": "2026-12-24",
+          "scope": "am",
+          "quote": "世界のことばでこんにちは！ 10:00～12:00 ※10:15開始"
+        },
+        {
+          "date": "2026-12-28",
+          "scope": "pm",
+          "quote": "大掃除の為閉室"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "年末年始 閉室日"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "年末年始 閉室日"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "年末年始 閉室日"
+        }
+      ],
+      "extractedAt": "2026-11-27T01:38:52.672Z"
+    },
+    {
+      "id": "minuma-2026-12",
+      "centerId": "minuma",
+      "month": "2026-12",
+      "pdfUrl": "https://www.sainoko.net/minuma/pdf/202612minuma.pdf",
+      "fetchedAt": "2026-11-27T01:22:10Z",
+      "sha256": "6a4f91a2646f8a9712a064f9c7a3c4c51d44018fdf81a1cd359db5b547ce4e5c",
+      "closures": [
+        {
+          "date": "2026-12-10",
+          "scope": "all-day",
+          "quote": "休室日"
+        },
+        {
+          "date": "2026-12-24",
+          "scope": "all-day",
+          "quote": "休室日"
+        },
+        {
+          "date": "2026-12-29",
+          "scope": "all-day",
+          "quote": "年末年始のお休み"
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "all-day",
+          "quote": "年末年始のお休み"
+        },
+        {
+          "date": "2026-12-31",
+          "scope": "all-day",
+          "quote": "年末年始のお休み"
+        }
+      ],
+      "extractedAt": "2026-11-27T01:35:16.317Z"
     }
   ],
   "events": [
@@ -6144,6 +7076,32 @@
       "origin": "regular-hours"
     },
     {
+      "id": "ipalette-2026-11-01-anger-management",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-01",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "アンガーマネジメントで笑顔の子育て",
+      "targetAge": "未就学児の保護者（子ども同伴可）",
+      "reservationRequired": true,
+      "capacity": 20,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-11-01-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-01",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-01-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -6242,6 +7200,69 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-11-02-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-02",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
+    },
+    {
+      "id": "ipalette-2026-11-02-hoppeppe",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-02",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "title": "ほっぺっぺひろば",
+      "description": "少人数でゆったりと遊び、気に入ったおもちゃは借りることができます。",
+      "targetAge": "未就学児と保護者",
+      "reservationRequired": true,
+      "capacity": 15,
+      "kind": "hiroba",
+      "origin": "extracted",
+      "tags": [
+        "おもちゃ図書館"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-02-hoppeppe-pm",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-02",
+      "startTime": "13:15",
+      "endTime": "14:45",
+      "title": "ほっぺっぺひろば",
+      "description": "少人数でゆったりと遊び、気に入ったおもちゃは借りることができます。",
+      "targetAge": "未就学児と保護者",
+      "reservationRequired": false,
+      "capacity": 15,
+      "kind": "hiroba",
+      "origin": "extracted",
+      "tags": [
+        "おもちゃ図書館"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-02-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-02",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-02-hiroba",
@@ -6415,6 +7436,49 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "ipalette-2026-11-03-kamishibai",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-03",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "紙芝居",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-03-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-03",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "hinadori-2026-11-04-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-04",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
     },
     {
       "id": "iwatsuki-2026-11-04-hiroba",
@@ -6631,6 +7695,34 @@
       "origin": "regular-hours"
     },
     {
+      "id": "ipalette-2026-11-05-ehon",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-05",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "絵本の読み語り",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-05-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-05",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-05-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -6825,6 +7917,51 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-11-06-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-06",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
+    },
+    {
+      "id": "ipalette-2026-11-06-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-06",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-11-06-snoezelen",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-06",
+      "startTime": "09:30",
+      "endTime": "17:30",
+      "title": "五感をやさしくしげきする部屋 スヌーズレン体験",
+      "description": "感覚をやさしく刺激する部屋で、ゆったりとした時間を体験してみませんか。",
+      "targetAge": "どなたでも",
+      "reservationRequired": true,
+      "capacity": 13,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
     },
     {
       "id": "iwatsuki-2026-11-06-hiroba",
@@ -7038,6 +8175,36 @@
       "origin": "regular-hours"
     },
     {
+      "id": "ipalette-2026-11-07-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-07",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-11-07-snoezelen",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-07",
+      "startTime": "09:30",
+      "endTime": "16:00",
+      "title": "五感をやさしくしげきする部屋 スヌーズレン体験",
+      "description": "感覚をやさしく刺激する部屋で、ゆったりとした時間を体験してみませんか。",
+      "targetAge": "どなたでも",
+      "reservationRequired": true,
+      "capacity": 10,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
       "id": "iwatsuki-2026-11-07-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -7145,6 +8312,18 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-11-08-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-08",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-08-hiroba",
@@ -7320,6 +8499,33 @@
       "origin": "regular-hours"
     },
     {
+      "id": "hinadori-2026-11-09-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-09",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
+    },
+    {
+      "id": "ipalette-2026-11-09-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-09",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-09-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -7456,6 +8662,65 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-11-10-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-10",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
+    },
+    {
+      "id": "ipalette-2026-11-10-baby-food",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-10",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "作ってみよう幼児食",
+      "description": "1歳になると肉・魚・野菜をしっかり食べることが大切になります。調理デモを見学した後、親子で試食します。大人のメニューにアレンジできる！",
+      "targetAge": "1歳～1歳6か月児と保護者",
+      "reservationRequired": true,
+      "capacity": 6,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "抽選"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-10-evacuation-drill",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-10",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "避難訓練",
+      "description": "あいぱれっと1階で大地震を想定した避難訓練を実施します。避難先の「はらっぱ」では、消火器体験や消防車の見学ができます。消防車の前で、子ども防火服を着て写真を撮ろう！来館者の皆さまのご参加とご協力をお願いいたします。",
+      "targetAge": "どなたでも",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-11-10-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-10",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "minami-2026-11-10-kango",
@@ -7822,6 +9087,35 @@
       "origin": "regular-hours"
     },
     {
+      "id": "ipalette-2026-11-12-oshiguruma",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-12",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "手押し車であそぼう",
+      "targetAge": "伝い歩きやよちよち歩きの乳幼児",
+      "reservationRequired": false,
+      "capacity": 7,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-12-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-12",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-12-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -7955,6 +9249,48 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-11-13-asobihiroba-paint",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-13",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "title": "あそびひろば -絵の具のお部屋-",
+      "description": "ビニール袋の上から指で絵の具を触ったり広げたりする、フィンガーペイントを楽しもう！",
+      "targetAge": "幼児（口の中に入れないで遊べる子）",
+      "reservationRequired": true,
+      "capacity": 6,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-11-13-asobihiroba-paint-2",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-13",
+      "startTime": "15:30",
+      "endTime": "16:30",
+      "title": "あそびひろば -絵の具のお部屋-",
+      "description": "ビニール袋の上から指で絵の具を触ったり広げたりする、フィンガーペイントを楽しもう！",
+      "targetAge": "幼児（口の中に入れないで遊べる子）",
+      "reservationRequired": true,
+      "capacity": 6,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-11-13-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-13",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-13-gogo-hiroba",
@@ -8133,6 +9469,18 @@
       "origin": "regular-hours"
     },
     {
+      "id": "ipalette-2026-11-14-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-14",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-14-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -8229,6 +9577,33 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-11-15-parent-child-sports",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-15",
+      "startTime": "10:00",
+      "endTime": "11:15",
+      "title": "わくわく親子運動会",
+      "description": "リレー、大玉ころがし、玉入れ、玉投げなどチームに分かれていろいろな競技を行います。親子で楽しく体を動かしましょう！",
+      "targetAge": "3歳児～小学3年生と保護者",
+      "reservationRequired": true,
+      "capacity": 15,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-11-15-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-15",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-15-gogo-hiroba",
@@ -8420,6 +9795,18 @@
       ]
     },
     {
+      "id": "ipalette-2026-11-16-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-16",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-16-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -8588,6 +9975,34 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-11-17-kamishibai",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-17",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "title": "紙芝居",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-17-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-17",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-17-hiroba",
@@ -8759,6 +10174,21 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-11-18-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-18",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
     },
     {
       "id": "iwatsuki-2026-11-18-fureai",
@@ -8964,6 +10394,34 @@
       "origin": "regular-hours"
     },
     {
+      "id": "ipalette-2026-11-19-ehon",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-19",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "title": "絵本の読み語り",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-19-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-19",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-19-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -9126,6 +10584,34 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-11-20-imo-hori",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-20",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "芋掘り体験",
+      "description": "親子で芋掘り体験をします。採れたさつま芋はお持ち帰りできます。服装：親子で汚れても良い服装・長靴または靴。持ち物：水分補給できるもの。大人用軍手・シャベルは園よりお貸しします。集合場所：芋畑…桜区西堀5-8 (フレンズドッグランとフットサルの間)。現地集合・現地解散です。",
+      "targetAge": "未就園児",
+      "capacity": 10,
+      "reservationRequired": true,
+      "location": "芋畑（桜区西堀5-8）",
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-11-20-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-20",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-20-akachan-salon-am",
@@ -9402,6 +10888,35 @@
       ]
     },
     {
+      "id": "ipalette-2026-11-21-asobihiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-21",
+      "startTime": "13:30",
+      "endTime": "16:00",
+      "title": "あそびひろば -からだを動かしてあそぼう♪-",
+      "description": "バランス遊びや運動遊びをしましょう。",
+      "targetAge": "幼児と保護者",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-21-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-21",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-21-birthday-photo",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -9599,6 +11114,35 @@
       ]
     },
     {
+      "id": "ipalette-2026-11-22-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-22",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-11-22-toy-hospital",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-22",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "title": "おもちゃの病院",
+      "description": "ご家庭のおもちゃの修理。部品代（500円程度）がかかる場合があります。おもちゃの状態によっては修理できない場合があります。",
+      "targetAge": "ご家庭のおもちゃの修理希望者",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
       "id": "iwatsuki-2026-11-22-birthday-photo",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -9757,6 +11301,45 @@
       "tags": [
         "身体測定"
       ]
+    },
+    {
+      "id": "ipalette-2026-11-23-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-23",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "hinadori-2026-11-24-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-24",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
+    },
+    {
+      "id": "ipalette-2026-11-24-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-24",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "minami-2026-11-24-hamigaki",
@@ -9943,6 +11526,21 @@
       "tags": [
         "月齢限定"
       ]
+    },
+    {
+      "id": "hinadori-2026-11-25-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-25",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
     },
     {
       "id": "iwatsuki-2026-11-25-birthday",
@@ -10238,6 +11836,64 @@
       ]
     },
     {
+      "id": "hinadori-2026-11-26-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-26",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
+    },
+    {
+      "id": "ipalette-2026-11-26-morning-cafe",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-26",
+      "startTime": "09:30",
+      "endTime": "10:30",
+      "title": "朝カフェ",
+      "description": "朝の時間にコーヒーでも飲んでほっこりしませんか？お飲み物をご用意してお待ちしています。今回はハンドセラピーによる癒しの体験もできますよ。地域の方もぜひどうぞ。",
+      "targetAge": "どなたでも",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-11-26-oshiguruma",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-26",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "手押し車であそぼう",
+      "targetAge": "伝い歩きやよちよち歩きの乳幼児",
+      "reservationRequired": false,
+      "capacity": 7,
+      "kind": "event",
+      "origin": "extracted",
+      "tags": [
+        "定期開催"
+      ]
+    },
+    {
+      "id": "ipalette-2026-11-26-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-26",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-26-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -10429,6 +12085,33 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-11-27-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-11",
+      "date": "2026-11-27",
+      "title": "子育て広場",
+      "kind": "hiroba",
+      "origin": "extracted",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "description": "予約制 OPEN。好きな時間で入退室ができます。",
+      "targetAge": "生後6週～未就園",
+      "reservationRequired": true,
+      "capacity": 6
+    },
+    {
+      "id": "ipalette-2026-11-27-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-27",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-27-gogo-hiroba",
@@ -10672,6 +12355,18 @@
       "origin": "regular-hours"
     },
     {
+      "id": "ipalette-2026-11-28-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-28",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
       "id": "iwatsuki-2026-11-28-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2026-11",
@@ -10783,6 +12478,30 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-11-29-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-29",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-11-30-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-11",
+      "date": "2026-11-30",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
     },
     {
       "id": "iwatsuki-2026-11-30-hiroba",
@@ -10959,8 +12678,4515 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-01-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-01",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-01-kamishibai",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-01",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "紙芝居",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-01-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-01",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-12-01-rinyushoku-1",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-01",
+      "startTime": "09:45",
+      "endTime": "10:45",
+      "title": "離乳食講座 第1回",
+      "targetAge": "3〜6か月児の保護者",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-01-rinyushoku-2",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-01",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "離乳食講座 第2回",
+      "targetAge": "7〜11か月児の保護者",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-01-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-01",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-01-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-01",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-01-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-01",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-01-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-01",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-01-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-01",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-01-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-01",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "seiga-2026-12-01-measurement",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-01",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "身体測定",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-01-2sai-measurement",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-01",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "身体測定",
+      "description": "2歳児専用。フェイスタオルをご持参ください。年齢別に測定日が決まっていますが、3歳未満のごきょうだいは一緒に測定できます。",
+      "targetAge": "2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-01-2sai-measurement-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-01",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "身体測定",
+      "description": "2歳児専用。フェイスタオルをご持参ください。",
+      "targetAge": "2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-01-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-01",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-02-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-02",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-02-ehon-mama",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-02",
+      "startTime": "09:45",
+      "title": "絵本でママの交流会",
+      "description": "絵本は子どもだけではなく大人も楽しめます。普段のいそがしさを忘れてホッと一息、絵本を見ながら交流を楽しみましょう。講座中はお子様を別室でお預かりします。託児付き！6～8名募集",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-02-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-02",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-02-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-02",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-02-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-02",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "description": "身体測定 ※バスタオル持参",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-02-morning-measurement",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-02",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "みんなのひろば・身体測定",
+      "description": "身体測定あり",
+      "targetAge": "1歳3か月以上",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-02-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-02",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-02-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-02",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-02-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-02",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-02-1sai-measurement",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-02",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "身体測定",
+      "description": "1歳児専用。フェイスタオルをご持参ください。年齢別に測定日が決まっていますが、3歳未満のごきょうだいは一緒に測定できます。",
+      "targetAge": "1歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-02-1sai-measurement-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-02",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "身体測定",
+      "description": "1歳児専用。フェイスタオルをご持参ください。",
+      "targetAge": "1歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-02-akachan-ohanashi",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-02",
+      "startTime": "10:30",
+      "title": "赤ちゃんおはなし会",
+      "description": "与野図書館の方が来て、絵本の読み聞かせとわらべ歌を行います。予約不要、参加者のみ入室可。10分前までにお越しください。参加以外の方は11:00～利用できます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-02-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-02",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-03-ehon",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-03",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "絵本の読み語り",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-03-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-03",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-03-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-03",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-03-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-03",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-03-eigo",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-03",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "えいごであそぼう",
+      "description": "ラフィンイングリッシュスクールの先生と一緒に楽しく英語で遊びませんか？歌やお話で英語に触れる体験を楽しんでみたい方はご参加ください。11:00～にこにこ広場",
+      "targetAge": "2歳対象",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-03-hiroba-11am",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-03",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "にこにこ広場",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-03-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-03",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-03-nenki-haihai",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-03",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "title": "ハイハイ期の赤ちゃんの時間",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-03-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-03",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-03-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-03",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-03-0sai-measurement",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-03",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "身体測定",
+      "description": "0歳児専用。フェイスタオルをご持参ください。年齢別に測定日が決まっていますが、3歳未満のごきょうだいは一緒に測定できます。",
+      "targetAge": "0歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-03-0sai-measurement-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-03",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "身体測定",
+      "description": "0歳児専用。フェイスタオルをご持参ください。",
+      "targetAge": "0歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-03-kangoshi-soudan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-03",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "看護師育児相談",
+      "description": "相談室にて。保育園での豊かな経験をもつ看護師が相談に応じます。おひとり30分。先着5組。",
+      "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-03-kangoshi-soudan-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-03",
+      "startTime": "13:30",
+      "endTime": "14:45",
+      "title": "看護師育児相談",
+      "description": "相談室にて。保育園での豊かな経験をもつ看護師が相談に応じます。おひとり30分。",
+      "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-03-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-03",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-04-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-04",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-04-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-04",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-12-04-snoezelen",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-04",
+      "startTime": "09:30",
+      "endTime": "17:30",
+      "title": "スヌーズレン体験",
+      "description": "五感をやさしくしげきする部屋。20分入れ替え制",
+      "targetAge": "どなたでも",
+      "capacity": 1,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-04-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-04",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-04-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-04",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-04-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-04",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-04-bebebebi-talk",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-04",
+      "startTime": "14:40",
+      "endTime": "16:00",
+      "title": "ベビベビとーく",
+      "description": "ねんね期",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-04-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-04",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-04-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-04",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-04-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-04",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-04-online-yoga",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-04",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "オンライン講座 産後ママ・ワンポイントヨガ",
+      "description": "ご自宅から参加できるワンポイントヨガです。ボランティアのママヨガ講師に教えていただきます。広場では行いません。Zoomで行うイベント。先着4組。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-04-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-04",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-04-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-04",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-05-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-05",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-12-05-snoezelen",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-05",
+      "startTime": "09:30",
+      "endTime": "16:00",
+      "title": "スヌーズレン体験",
+      "description": "五感をやさしくしげきする部屋。20分入れ替え制",
+      "targetAge": "どなたでも",
+      "capacity": 1,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-05-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-05",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-05-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-05",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-05-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-05",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-05-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-05",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-05-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-05",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-05-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-05",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-05-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-05",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-06-oyako-undou",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-06",
+      "startTime": "09:30",
+      "endTime": "10:30",
+      "title": "親子で運動ってたのしいね",
+      "targetAge": "2歳〜年長と保護者",
+      "capacity": 10,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-06-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-06",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-06-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-06",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-06-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-06",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-06-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-06",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-06-asonde-manabu",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-06",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "あそんでマナブ♪パパサンデー",
+      "description": "赤ちゃん・子どもと、クリスマスを楽しもう♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-06-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-06",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-06-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-06",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-06-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-06",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-06-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-06",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-07-hoppeppe",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-07",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "title": "ほっぺっぺひろば 第1回",
+      "description": "少人数でゆったりと遊び、気に入ったおもちゃは借りることができます",
+      "targetAge": "未就学児と保護者",
+      "capacity": 15,
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-07-hoppeppe-2",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-07",
+      "startTime": "13:15",
+      "endTime": "14:45",
+      "title": "ほっぺっぺひろば 第2回",
+      "description": "少人数でゆったりと遊び、気に入ったおもちゃは借りることができます",
+      "targetAge": "未就学児と保護者",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-07-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-07",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-07-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-07",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-07-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-07",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-07-hajime",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-07",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "はじめのいっぽ",
+      "description": "センターに遊びに行ってみたいけど不安だなと感じている方、いっぽ踏み出してみませんか？初めての方同士のおしゃべりやふれあい遊びなどを楽しみましょう。広場のご利用が初めての方対象",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-07-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-07",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-07-nenki-craft",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-07",
+      "startTime": "13:40",
+      "endTime": "15:00",
+      "title": "ねんね期工作 クリスマスリース☆",
+      "description": "足型を取って、かわいいクリスマスリースを作ろう♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-07-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-07",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "seiga-2026-12-07-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-07",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-07-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-07",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-07-christmas",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-07",
+      "startTime": "10:30",
+      "title": "楽しいクリスマス",
+      "description": "クリスマスソングに合わせて楽器に触れたりして、みんなで楽しく過ごします。対象：歩ける子、定員：15組",
+      "targetAge": "歩ける子",
+      "capacity": 15,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-07-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-07",
+      "title": "ぴよぴよ広場",
+      "description": "１３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-08-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-08",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-08-hawaiian",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-08",
+      "startTime": "10:15",
+      "endTime": "11:15",
+      "title": "ハワイアンリトミック",
+      "targetAge": "1歳6か月児〜2歳児",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-08-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-08",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "minami-2026-12-08-0sai-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-08",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "0歳さんの広場",
+      "description": "看護師による育児相談あり（相談のみ予約：4組、①9:00～②9:45～③10:30～④11:15～）。経験豊かな保育園看護師による育児相談を行います。相談室にて行います。（1組30分程度）広場で遊んでいただきながら、順番が来ましたらお声がけします。",
+      "targetAge": "0歳",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-08-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-08",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-08-rythmique",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-08",
+      "startTime": "14:00",
+      "endTime": "14:30",
+      "title": "親子ｄｅリトミック 第1回",
+      "description": "生後5か月位からご参加いただけます",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-08-rythmique-2",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-08",
+      "startTime": "14:50",
+      "endTime": "15:20",
+      "title": "親子ｄｅリトミック 第2回",
+      "description": "生後5か月位からご参加いただけます",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-08-christmas-afternoon",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-08",
+      "startTime": "13:30",
+      "endTime": "14:45",
+      "title": "クリスマス会 Ⅱ部",
+      "description": "サンタさんがプレゼントを持って来てくれるよ🎅 13:15入室 ※午前午後共に時間厳守",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-08-christmas-morning",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-08",
+      "startTime": "10:15",
+      "endTime": "11:30",
+      "title": "クリスマス会 Ⅰ部",
+      "description": "サンタさんがプレゼントを持って来てくれるよ🎅 10:00入室 ※午前午後共に時間厳守",
+      "targetAge": "1歳3か月以上",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-08-mushiba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-08",
+      "title": "むし歯予防教室",
+      "description": "お申込み済の方対象。午前開催。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-08-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-08",
+      "title": "わくわくひろば",
+      "description": "１３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-08-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-08",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-08-12sai-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-08",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "1・2歳児専用広場 リズム遊び",
+      "description": "ボランティア講師のピアノ演奏に合わせて親子でふれあいながら楽しく身体を動かしましょう。歩行できるお子さん向けの内容です。11:00～11:30",
+      "targetAge": "1・2歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-08-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-08",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "hinadori-2026-12-09-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-09",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-09-fureai",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-09",
+      "startTime": "10:30",
+      "title": "ふれあいあそび",
+      "description": "1歳以上のお友達が参加できます。お家に飾れる簡単なクリスマス飾りを作ります。",
+      "targetAge": "1歳以上",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-09-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-09",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-09-0sai-measurement",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-09",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "0歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。今月は、南区保健センターによる【育児相談会】を行います。ご希望の方は、当日受付にてお申し込みください。（先着順）育児相談受付時間9:30～10:00、保健師・管理栄養士・歯科衛生士が相談をお受けいたします。",
+      "targetAge": "0歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-09-0sai-measurement-pm",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-09",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "0歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "0歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-09-kosodate-salon-momo",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-09",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "子育てサロン もも",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-09-eigo",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-09",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "英語であそぼ！",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-09-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-09",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-09-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-09",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2026-12-09-tsukutte-asobo",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-09",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "作ってあそぼう！",
+      "description": "お子さんと一緒にお絵かきやシールはりなど工作を楽しみましょう。1歳半～3歳未満の親子",
+      "targetAge": "1歳半～3歳未満",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "seiga-2026-12-09-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-09",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-09-0sai-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-09",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "0歳児専用広場",
+      "description": "おっぱい相談あり（予約制：助産師による相談、先着4名、おひとり15分、14:30～15:30）",
+      "targetAge": "0歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-09-oppai-soudan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-09",
+      "startTime": "14:30",
+      "endTime": "15:30",
+      "title": "おっぱい相談",
+      "description": "助産師による相談。先着4名、おひとり15分。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-09-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-09",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-09-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-09",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-10-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-10",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-12-10-teoshiguruma",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-10",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "手押し車であそぼう",
+      "targetAge": "伝い歩きやよちよち歩きの乳幼児",
+      "capacity": 7,
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-10-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-10",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-10-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-10",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-10-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-10",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-10-afternoon-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-10",
+      "startTime": "13:30",
+      "endTime": "16:00",
+      "title": "みんなのひろば",
+      "description": "13:30～16:00",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-10-mogumogu",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-10",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "title": "もぐもぐ教室",
+      "description": "離乳食・材料費徴収 (食器・食具持参) 10:15入室",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-10-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-10",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-10-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-10",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-10-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-10",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-10-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-10",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-11-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-11",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-11-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-11",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-11-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-11",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-11-ohanashikai",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-11",
+      "startTime": "10:45",
+      "title": "おはなしかい",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-11-1sai-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-11",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "1歳さんの広場",
+      "targetAge": "1歳",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-11-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-11",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-11-craft",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-11",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "工作 クリスマスリース☆",
+      "description": "足型を取って、かわいいクリスマスリースを作ろう♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-11-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-11",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "nishi-2026-12-11-warabeuta",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-11",
+      "startTime": "13:15",
+      "endTime": "16:00",
+      "title": "わらべうたベビーマッサージ",
+      "targetAge": "2か月～歩行開始前まで",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-11-gospel-concert",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-11",
+      "startTime": "11:00",
+      "title": "ゴスペルコンサート",
+      "description": "ママたちのサークル「リトルライツ」のみなさんによるゴスペルライブコンサートを行います。ぜひ親子でお楽しみください。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-11-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-11",
+      "title": "わくわくひろば",
+      "description": "１３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-11-hajime",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-11",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "title": "はじめのいっぽ",
+      "description": "にこにこ広場に行ってみたいけれど、初めては少し不安・・・。そんなはじめてさん同士で交流しながら広場 遊びを体験しませんか？0～2歳児",
+      "targetAge": "0～2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-11-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-11",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-11-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-11",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-12-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-12",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-12-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-12",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "午前のみ",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-12-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-12",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-12-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-12",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-12-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-12",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-12-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-12",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-12-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-12",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-12-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-12",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-13-kumade",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-13",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "ミニくまでをつくろう",
+      "description": "オリジナルの熊手をつくり、福を招き入れましょう。申込：11/29（日）～定員に達する迄",
+      "targetAge": "どなたでも",
+      "capacity": 24,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-13-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-13",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-13-christmas",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-13",
+      "startTime": "10:30",
+      "title": "クリスマス会",
+      "description": "わくわくサンデー 午前の部 10:30〜（10:15開室）午後の部 13:30〜（13:15開室）楽しいプログラムを企画中です！",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-13-christmas-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-13",
+      "startTime": "13:30",
+      "title": "クリスマス会",
+      "description": "わくわくサンデー 午後の部",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-13-papa-mama-craft",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-13",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "パパ＆ママと作ってあそぼう",
+      "description": "おとうさん、おかあさんと一緒に簡単な製作をして楽しみましょう。今月はクリスマスの飾りを作ります。",
+      "capacity": 15,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-13-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-13",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-13-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-13",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-13-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-13",
+      "title": "わくわくひろば",
+      "description": "１３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2026-12-13-uta-concert",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-13",
+      "startTime": "10:30",
+      "title": "うたのコンサート",
+      "description": "うたを歌ったり、音楽に合わせてリズムをとったり親子で楽しい時間を過ごしませんか。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-13-papa-no-jikan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-13",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "パパのじかん『冬のお楽しみ会』",
+      "description": "クリスマスの雰囲気をみんなで楽しみましょう。ご家族で参加できます。内容は当日のお楽しみ。0～2歳児、先着25組。15分前からの入室となります。",
+      "targetAge": "0～2歳児",
+      "capacity": 25,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-13-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-13",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-13-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-13",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-14-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-14",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-14-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-14",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-14-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-14",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-14-massage",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-14",
+      "startTime": "13:40",
+      "endTime": "15:00",
+      "title": "親子ふれあいひろば（ベビーマッサージ）",
+      "description": "オイルを使わないベビーマッサージを習って、ふれあい遊びを楽しみましょう！1か月健診後の0歳の赤ちゃんが対象。バスタオル持参",
+      "targetAge": "1か月健診後の0歳",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-14-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-14",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-14-birthday",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-14",
+      "startTime": "10:15",
+      "endTime": "11:30",
+      "title": "12月生まれのお誕生日会🍰＆ハーフバースデー",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-14-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-14",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-14-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-14",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-14-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-14",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-15-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-15",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-15-double-care",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-15",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "title": "ダブルケアカフェ＠あいぱれっと",
+      "description": "子育てと介護、子育てと障害児のケアなど、同時並行でケアを行っている方同士の交流の場です。出入り自由。お子さん同伴の場合は事前にお知らせください。",
+      "targetAge": "ダブルケア当事者",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-15-kamishibai",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-15",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "title": "紙芝居",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-15-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-15",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-15-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-15",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-15-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-15",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-15-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-15",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-15-craft",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-15",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "title": "工作 クリスマスリース☆",
+      "description": "足型を取って、かわいいクリスマスリースを作ろう♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-15-eigo",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-15",
+      "startTime": "11:20",
+      "endTime": "11:35",
+      "title": "えいごあそび",
+      "description": "手遊びや絵本など、英語にふれてみよう♪赤ちゃんからどうぞ",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-15-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-15",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "nishi-2026-12-15-rythmique",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-15",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "英語で楽しくリトミック♪",
+      "targetAge": "6か月以上",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-15-happy-birthday",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-15",
+      "startTime": "10:30",
+      "title": "12月のハッピーバースデー",
+      "description": "お誕生月のお子さんのお祝いをします。12月のお誕生月のお子さんは、予めお申し込みください。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-15-hokenshi",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-15",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "保健師さんとお話",
+      "description": "子育ての悩みや不安などを保健師さんに相談してみませんか。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-15-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-15",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-15-atelier",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-15",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "アトリエ彩球さん『コラージュレリーフ』",
+      "description": "立体的にコラージュすることを楽しもう！親子で汚れてもよい服装。受付期間 11月30日(月)12:30～",
+      "targetAge": "1歳6ヵ月以上のお子様と保護者様1名",
+      "capacity": 8,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-15-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-15",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-15-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-15",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-16-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-16",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-16-birthday",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-16",
+      "startTime": "10:30",
+      "title": "お誕生日会",
+      "description": "12月生まれのお友だちが参加できます。足形スタンプをとりますので10:15までにお越しください。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-16-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-16",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-16-online-birthday",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-16",
+      "startTime": "14:30",
+      "title": "オンラインdeお誕生日会",
+      "description": "PDF下部の注記参照",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-16-1sai-measurement",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-16",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "1歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "1歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-16-1sai-measurement-pm",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-16",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "1歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "1歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-16-futago",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-16",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "ふたご・みつご・きょうだいサロン",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-16-afternoon-1sai",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-16",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "1歳児ランド",
+      "targetAge": "1歳以上～2歳未満",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-16-puppet",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-16",
+      "startTime": "10:15",
+      "endTime": "11:30",
+      "title": "人形劇 クリスマスバージョン",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-16-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-16",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-16-birthday",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-16",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "12月生まれさんのお誕生会",
+      "description": "手形、身長・体重を記録したお誕生カードを作ろう。お誕生カードに貼るL版程度(横向き)のお写真持参。受付期間 11月30日(月)12:30～",
+      "capacity": 10,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-16-baby-rythmique",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-16",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "ベビーリトミック・ベビーマッサージ",
+      "description": "ベビーマッサージインストラクターによる、ピアノの音に合わせて体を動かすリトミックや成長促進に役立つマッサージです。床に敷くタオルをご持参ください。0歳児、初めての方限定、先着25組。",
+      "targetAge": "0歳児",
+      "capacity": 25,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-16-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-16",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-16-akachan-ohanashi",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-16",
+      "startTime": "10:30",
+      "title": "赤ちゃんおはなし会",
+      "description": "与野図書館の方が来て、絵本の読み聞かせとわらべ歌を行います。予約不要、参加者のみ入室可。10分前までにお越しください。参加以外の方は11:00～利用できます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-16-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-16",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-17-ehon",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-17",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "title": "絵本の読み語り",
+      "targetAge": "小学生以下",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-17-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-17",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-17-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-17",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-17-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-17",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-17-hiroba-11am",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-17",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "にこにこ広場",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-17-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-17",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minami-2026-12-17-warabeuta",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-17",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "わらべ唄とお話会",
+      "description": "お話サークルの方に、わらべ唄と絵本の読み聞かせをしていただきます。11:00～にこにこ広場",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-17-craft",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-17",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "工作 クリスマスリース☆",
+      "description": "足型を取って、かわいいクリスマスリースを作ろう♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-17-haihai",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-17",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "title": "ハイハイ期の赤ちゃんの時間",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-17-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-17",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-17-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-17",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-17-hattatsu-soudan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-17",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "発達相談",
+      "description": "公認心理士・発達心理学講師による相談。先着3組、おひとり30分。",
+      "capacity": 3,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-17-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-17",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "urawa-2026-12-17-sunsun-salon",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-17",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "サンサンサロン",
+      "description": "公認心理士・発達心理学講師・子育て支援員に相談をされたことのある方や、発達に不安や心配のあるお子さんとご家族は、ふれあいの場としてお気軽にご利用ください。ゆったりと遊びながら安心して過ごせるように子育て支援員が寄り添います。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-17-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-17",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-18-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-18",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-18-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-18",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-18-akachan-am",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-18",
+      "startTime": "10:30",
+      "title": "赤ちゃんサロン",
+      "description": "0歳のお友達が参加できます。ふれあい遊び、わらべ歌、絵本などを親子で楽しみましょう！身長、体重の計測も行います。持ち物：バスタオル",
+      "targetAge": "0歳",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-18-akachan-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-18",
+      "startTime": "14:00",
+      "title": "赤ちゃんサロン",
+      "description": "0歳のお友達が参加できます。ふれあい遊び、わらべ歌、絵本などを親子で楽しみましょう！身長、体重の計測も行います。持ち物：バスタオル",
+      "targetAge": "0歳",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-18-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-18",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-18-birthday",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-18",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "12月の誕生会",
+      "description": "お写真を貼ったお誕生カードをプレゼント♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-18-mama-stretch",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-18",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "title": "産後＆子育て中のからだを整えるストレッチ講座",
+      "description": "当プログラム初参加の方が優先です",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-18-afternoon-momochan-stretch",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-18",
+      "startTime": "13:15",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム ママのストレッチ",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-18-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-18",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-18-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-18",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-18-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-18",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "urawa-2026-12-18-warabeuta",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-18",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "title": "親子でわらべうた",
+      "description": "おはなしサークルの方によるわらべうたと、おはなしの読み聞かせです。ライブ配信あり（Zoom、先着4組）。0～2歳児",
+      "targetAge": "0～2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-18-christmas-craft",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-18",
+      "title": "クリスマス制作コーナー",
+      "description": "『サンタさんのツリーハウス』が作れます。お気軽にご参加ください。フォトコーナーもご用意します。クリスマスの雰囲気を楽しみましょう。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-18-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-18",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-19-asobi",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-19",
+      "startTime": "13:30",
+      "endTime": "16:00",
+      "title": "あそびひろば",
+      "description": "バランス遊びや運動遊びをしましょう",
+      "targetAge": "幼児と保護者",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-19-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-19",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-19-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-19",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-19-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-19",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-19-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-19",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-19-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-19",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-19-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-19",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-19-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-19",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-19-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-19",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-19-christmas-craft",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-19",
+      "title": "クリスマス制作コーナー",
+      "description": "『サンタさんのツリーハウス』が作れます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-19-futago",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-19",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "ふたごタイム",
+      "description": "ふたご限定（0～3歳未満）。対象・定員：乳幼児親子 5組",
+      "targetAge": "ふたご限定（0～3歳未満）",
+      "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-19-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-19",
+      "title": "ぴよぴよ広場",
+      "description": "１３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-20-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-20",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-20-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-20",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-20-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-20",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-20-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-20",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minami-2026-12-20-ryo-live",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-20",
+      "startTime": "10:00",
+      "endTime": "10:45",
+      "title": "えいごであそぼう Ryoせんせいのスペシャルライブ",
+      "description": "支援センターみなみで行っている「えいごであそぼう」の石口先生によるスペシャルライブです。人生で一度は耳にしたことのある名曲をカバー。おとうさんおかあさんが聞いていた懐かしい曲をお子さんと一緒に楽しみませんか？",
+      "capacity": 30,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-20-christmas-oto",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-20",
+      "startTime": "14:00",
+      "endTime": "14:30",
+      "title": "クリスマス☆おとのひろば♪",
+      "description": "親子のふれあい遊びを楽しんだり、クリスマスの歌に合わせて身体を動かそう",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-20-papa-sunday",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-20",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "パパサンデーイベント「もっと、子どもと仲良く遊ぶ方法」講座",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-20-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-20",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-20-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-20",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-20-papa-sunday-am",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-20",
+      "startTime": "09:45",
+      "endTime": "10:15",
+      "title": "パパサンデー『クリスマスコンサート』",
+      "description": "クリスマスの生演奏を楽しみましょう。ご家族で参加できます。床に座って聴く演奏会の為、必要に応じて敷物等をご持参ください。0～2歳児、各回先着25組。開始15分前からの受付となります。コンサートの前後は遊べません。",
+      "targetAge": "0～2歳児",
+      "capacity": 25,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-20-papa-sunday-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "title": "パパサンデー『クリスマスコンサート』",
+      "description": "クリスマスの生演奏を楽しみましょう。ご家族で参加できます。床に座って聴く演奏会の為、必要に応じて敷物等をご持参ください。0～2歳児、各回先着25組。開始15分前からの受付となります。コンサートの前後は遊べません。",
+      "targetAge": "0～2歳児",
+      "capacity": 25,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-20-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-20",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-20-christmas-craft",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-20",
+      "title": "クリスマス制作コーナー",
+      "description": "『サンタさんのツリーハウス』が作れます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-20-kouku-care",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-20",
+      "startTime": "10:30",
+      "title": "口腔ケア講座",
+      "description": "講師：中央区保健センター歯科衛生士。歯の磨き方やむし歯予防を学びます。定員：15組",
+      "capacity": 15,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-20-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-20",
+      "title": "ぴよぴよ広場",
+      "description": "１３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-21-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-21",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-21-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-21",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-21-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-21",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-21-2sai-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-21",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "2歳さんの広場",
+      "targetAge": "2歳",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-21-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-21",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-21-nenki",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-21",
+      "startTime": "13:40",
+      "endTime": "15:00",
+      "title": "ねんね期の赤ちゃんの時間",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-21-ohanashi",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-21",
+      "startTime": "10:15",
+      "endTime": "10:35",
+      "title": "おはなしの森 by メープルシロップ",
+      "description": "手遊びタイム「クリスマス☆スペシャル」楽器演奏付きの歌や絵本・紙芝居♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-21-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-21",
+      "startTime": "13:15",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム ねんねのあかちゃん∔ピヨピヨランド",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-21-ken-chan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-21",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "ケンちゃんじいちゃんと福話来さん",
+      "description": "オンラインあり",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "seiga-2026-12-21-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-21",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-21-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-21",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-21-christmas-craft",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-21",
+      "title": "クリスマス制作コーナー",
+      "description": "『サンタさんのツリーハウス』が作れます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-21-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-21",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-22-concierge",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-22",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "コンシェルジュといっしょ",
+      "description": "ゲーム・ふれあい遊び、絵本の読み語りなど、一緒に楽しい時間を過ごしましょう。申込：12/8（火）～定員に達する迄",
+      "targetAge": "2歳児と保護者",
+      "capacity": 12,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-22-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-22",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "minami-2026-12-22-baby-massage-1",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-22",
+      "startTime": "13:15",
+      "endTime": "14:15",
+      "title": "ベビーマッサージ",
+      "description": "オイルを使わない、服の上から行う手軽なマッサージです。マッサージを通して親子のふれあいを楽しみましょう。初めての方。床に敷くバスタオルをお持ちください。",
+      "targetAge": "0歳対象",
+      "capacity": 10,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-22-baby-massage-2",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-22",
+      "startTime": "14:30",
+      "endTime": "15:30",
+      "title": "ベビーマッサージ",
+      "description": "オイルを使わない、服の上から行う手軽なマッサージです。マッサージを通して親子のふれあいを楽しみましょう。初めての方。床に敷くバスタオルをお持ちください。",
+      "targetAge": "0歳対象",
+      "capacity": 10,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-22-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-22",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-22-birthday",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-22",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "12月の誕生会",
+      "description": "お写真を貼ったお誕生カードをプレゼント♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-22-afternoon-momochan-dev",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-22",
+      "startTime": "13:15",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム『あかちゃんの発達講座Ⅱ』",
+      "targetAge": "あんよの前まで",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-22-dental",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-22",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "歯科衛生士講座 シリーズⅠ「むし歯のはなし」",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-22-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-22",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2026-12-22-warabeuta",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-22",
+      "startTime": "10:30",
+      "title": "わらべ歌とおはなし",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "seiga-2026-12-22-christmas",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-22",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "クリスマス会",
+      "description": "クリスマス気分を一緒に味わいましょう。制作を楽しもう！楽器に触れてみよう！ブラックパネルシアターを見よう！きょうだいは連名で申込ください。受付期間 11月30日(月)12:30～",
+      "capacity": 12,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-22-oshaberi",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-22",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "おしゃべり広場",
+      "description": "栄養士さんがにこにこ広場にいらっしゃいます。食に関することをみんなで共有・共感しながら楽しくお喋りしませんか？0～2歳児",
+      "targetAge": "0～2歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-22-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-22",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "hinadori-2026-12-23-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-23",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-23-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-23",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-23-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-23",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-23-2sai-measurement",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-23",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "2歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "2歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-23-2sai-measurement-pm",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-23",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "2歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "2歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-23-seminar",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-23",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "空飛ぶ教室✈「子育てセミナーみぬまっく」",
+      "description": "赤ちゃん・子どもが「ことばの世界」に出会う時",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-23-afternoon-craft-younger",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-23",
+      "startTime": "13:45",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム『手型アート クリスマス飾り』",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-23-craft-older",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-23",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "作って遊ぼう！『手型アート クリスマス飾り』",
+      "targetAge": "1歳3か月以上",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-23-measurement",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-23",
+      "title": "すくすく測定",
+      "description": "身長・体重を測ってお子さんの成長を見守っていきましょう。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "seiga-2026-12-23-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-23",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-23-12sai-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-23",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "1・2歳児専用広場 乗り物の日",
+      "description": "乗用玩具を出します。1・2歳児",
+      "targetAge": "1・2歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-23-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-23",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-23-birthday",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-23",
+      "startTime": "10:30",
+      "title": "お誕生会",
+      "description": "お誕生月のお友達に手作りのカードと冠をプレゼントしてお祝いします。お誕生会までに3歳を迎えた方もご参加できます。事前お申込制。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-23-christmas-craft",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-23",
+      "title": "クリスマス制作コーナー",
+      "description": "『サンタさんのツリーハウス』が作れます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-23-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-23",
+      "title": "ぴよぴよ広場",
+      "description": "１３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-24-oyako-kyoshitsu",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-24",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "1・2歳児対象 親子教室",
+      "description": "クリスマス制作。お菓子のプレゼントもあります。アレルギーのある方はお気をつけください。申し込み開始：12月7日（月）9：00～",
+      "targetAge": "2023年4月2日～2025年4月1日生まれ",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted",
+      "location": "ひなどり幼稚園支援ROOM"
+    },
+    {
+      "id": "ipalette-2026-12-24-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-24",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "ipalette-2026-12-24-teoshiguruma",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-24",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "手押し車であそぼう",
+      "targetAge": "伝い歩きやよちよち歩きの乳幼児",
+      "capacity": 7,
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-24-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-24",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-24-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-24",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-24-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-24",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-24-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-24",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "nishi-2026-12-24-world-language",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-24",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "世界のことばでこんにちは！",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-24-measurement",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-24",
+      "title": "すくすく測定",
+      "description": "身長・体重を測ってお子さんの成長を見守っていきましょう。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "seiga-2026-12-24-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-24",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-24-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-24",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-24-christmas-craft",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-24",
+      "title": "クリスマス制作コーナー",
+      "description": "『サンタさんのツリーハウス』が作れます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-24-measurement",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-24",
+      "startTime": "09:15",
+      "endTime": "11:15",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-24-measurement-pm",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-24",
+      "startTime": "13:00",
+      "endTime": "15:30",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-24-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-24",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2026-12-25-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2026-12",
+      "date": "2026-12-25",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "ipalette-2026-12-25-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-25",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-25-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-25",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-25-ohanashikai",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-25",
+      "startTime": "10:45",
+      "title": "おはなしかい",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-25-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-25",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minami-2026-12-25-zoom-fureai-1",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-25",
+      "startTime": "14:00",
+      "endTime": "14:30",
+      "title": "Zoom 子どもの自己肯定感を育むふれあい遊び",
+      "description": "毎日のタッチケアやふれあい遊びを通して、赤ちゃんの「愛されている実感（自己肯定感）」の土台を育む時間です。おうちで今日からすぐにできるスキンシップのコツをお伝えします。",
+      "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-25-zoom-fureai-2",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-25",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Zoom 子どもの自己肯定感を育むふれあい遊び",
+      "description": "毎日のタッチケアやふれあい遊びを通して、赤ちゃんの「愛されている実感（自己肯定感）」の土台を育む時間です。おうちで今日からすぐにできるスキンシップのコツをお伝えします。",
+      "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-25-akachan-issho",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-25",
+      "startTime": "14:40",
+      "endTime": "16:00",
+      "title": "「赤ちゃんといっしょ」がうれしくなる時間",
+      "description": "ゆっくり、わらべ歌あそびや手遊びなどを楽しみながら、赤ちゃんと、ほっとうれしい時間を過ごしましょう♪",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-25-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-25",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-25-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-25",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-25-minna-no-oheya-1",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-25",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "title": "みんなのお部屋",
+      "description": "オンラインのみ（Zoom）。①パパ・ママ・ボランティアさんが主役！広場を一緒に盛り上げてくださる方大募集！楽器の演奏・離乳食講座等、大歓迎です。行事の打ち合わせを行います。まずは、お電話にてボランティア登録の詳細をお伝えいたします。各回先着4組。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-25-minna-no-oheya-2",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-25",
+      "startTime": "14:45",
+      "endTime": "15:45",
+      "title": "みんなのお部屋",
+      "description": "オンラインのみ（Zoom）。②利用者様からのリクエストで、これから赤ちゃんを迎える「プレパパ・ママの会」を開催します。日常のことやこんな時どうしてる？など皆で共有しませんか。各回先着4組。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-25-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-25",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-25-christmas-craft",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-25",
+      "title": "クリスマス制作コーナー",
+      "description": "『サンタさんのツリーハウス』が作れます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-25-measurement",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-25",
+      "startTime": "09:15",
+      "endTime": "11:15",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-25-measurement-pm",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-25",
+      "startTime": "13:00",
+      "endTime": "15:30",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-25-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-25",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-26-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-26",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-26-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-26",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-26-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-26",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-26-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-26",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2026-12-26-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-26",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-26-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-26",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-26-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-26",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2026-12-26-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-26",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-26-measurement",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-26",
+      "startTime": "09:15",
+      "endTime": "11:15",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-26-measurement-pm",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-26",
+      "startTime": "13:00",
+      "endTime": "15:30",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-26-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-26",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-27-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-27",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-27-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-27",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-27-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-27",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2026-12-27-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2026-12",
+      "date": "2026-12-27",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minuma-2026-12-27-papa-salon",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-27",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "title": "パパがひらく子育てサロン「すもも」",
+      "description": "パパも子育て支援センターにいらしてみませんか？「パパの絵本シアター」やパネルシアター、手遊び歌などを楽しむ時間、子どもや子育てのことなどを話し聴きあえる時間もあります",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-27-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-27",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-27-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-27",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2026-12-27-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2026-12",
+      "date": "2026-12-27",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "yono-2026-12-27-measurement",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-27",
+      "startTime": "09:15",
+      "endTime": "11:15",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-27-measurement-pm",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-27",
+      "startTime": "13:00",
+      "endTime": "15:30",
+      "title": "のびのび身体測定",
+      "description": "初回に測定カードをお渡しします。予約不要",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-27-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-27",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "ipalette-2026-12-28-regular-hiroba",
+      "centerId": "ipalette",
+      "sourceDocumentId": "ipalette-2026-12",
+      "date": "2026-12-28",
+      "title": "ぱれっとひろば",
+      "description": "9:00～20:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "乳幼児親子"
+    },
+    {
+      "id": "iwatsuki-2026-12-28-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-28",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2026-12-28-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2026-12",
+      "date": "2026-12-28",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minuma-2026-12-28-nenki",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2026-12",
+      "date": "2026-12-28",
+      "startTime": "13:40",
+      "endTime": "15:00",
+      "title": "ねんね期の赤ちゃんの時間",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2026-12-28-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2026-12",
+      "date": "2026-12-28",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "omiya-2026-12-28-online",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-28",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "オンラインわくわくひろば",
+      "description": "支援センターになかなか来られない方とオンライン（zoom）でお会いできたらと思います。簡単な手あそびなどを一緒にしませんか。",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2026-12-28-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2026-12",
+      "date": "2026-12-28",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "seiga-2026-12-28-hiroba",
+      "centerId": "seiga",
+      "sourceDocumentId": "seiga-2026-12",
+      "date": "2026-12-28",
+      "startTime": "07:30",
+      "endTime": "12:30",
+      "title": "せいがのひろば",
+      "targetAge": "生後6週～のお子さまと保護者様1名",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "yono-2026-12-28-regular-hiroba",
+      "centerId": "yono",
+      "sourceDocumentId": "yono-2026-12",
+      "date": "2026-12-28",
+      "title": "ぴよぴよ広場",
+      "description": "９：００～１２：００ １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
     }
   ],
-  "generatedAt": "2026-10-29T12:29:28.501Z",
+  "generatedAt": "2026-11-27T01:38:53.337Z",
   "version": "1.0.0"
 }

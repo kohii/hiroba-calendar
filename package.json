@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.25.1",
   "engines": {
     "node": ">=26.13.1",
     "pnpm": ">=12.16.1"
@@ -28,12 +28,12 @@
     "day-summary": "node --experimental-strip-types scripts/day-summary.ts"
   },
   "dependencies": {
-    "astro": "7.4.2"
+    "astro": "7.4.13"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "typescript": "^7.0.2"
   }
 }
