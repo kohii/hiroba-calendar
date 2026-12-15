@@ -2532,6 +2532,128 @@
         }
       ],
       "extractedAt": "2026-11-27T01:35:16.317Z"
+    },
+    {
+      "id": "omiya-2027-01",
+      "centerId": "omiya",
+      "month": "2027-01",
+      "pdfUrl": "https://www.wakaba-asunaro.jp/library/6662c3046985d13334e93bf0/6b1f6fe29749cdcebd0444ba.pdf",
+      "fetchedAt": "2026-12-15T01:18:00Z",
+      "sha256": "0ee1d296f97c7cd6af8c3b5a281e52fd0eca01d1ecf5996ea1d9e901c3c01f0c",
+      "closures": [
+        {
+          "date": "2027-01-01",
+          "scope": "all-day",
+          "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+        },
+        {
+          "date": "2027-01-02",
+          "scope": "all-day",
+          "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+        },
+        {
+          "date": "2027-01-03",
+          "scope": "all-day",
+          "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+        },
+        {
+          "date": "2027-01-04",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2027-01-11",
+          "scope": "all-day",
+          "quote": "成人の日"
+        },
+        {
+          "date": "2027-01-18",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2027-01-21",
+          "scope": "pm",
+          "quote": "<午後> ★育児学級 予約済の方"
+        },
+        {
+          "date": "2027-01-25",
+          "scope": "pm",
+          "quote": "<午後> ★保健師さんとお話 予約制"
+        },
+        {
+          "date": "2027-01-27",
+          "scope": "all-day",
+          "quote": "★すくすく測定 予約制"
+        },
+        {
+          "date": "2027-01-28",
+          "scope": "all-day",
+          "quote": "★すくすく測定 予約制"
+        },
+        {
+          "date": "2027-01-29",
+          "scope": "pm",
+          "quote": "<午前> わくわくひろば <午後> ★オンライン"
+        },
+        {
+          "date": "2027-01-31",
+          "scope": "all-day",
+          "quote": "第5日曜日のためお休み"
+        }
+      ],
+      "extractedAt": "2026-12-15T01:26:56.943Z"
+    },
+    {
+      "id": "iwatsuki-2027-01",
+      "centerId": "iwatsuki",
+      "month": "2027-01",
+      "pdfUrl": "https://kawai-daynursery.jp/wp-content/uploads/2026/12/hina-202701.pdf",
+      "fetchedAt": "2026-12-15T01:18:00Z",
+      "sha256": "5ade0f265546680af8fd46f3409fdaa9053f0a23c15758b5fc9bac37acc2198b",
+      "closures": [
+        {
+          "date": "2027-01-01",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2027-01-02",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2027-01-03",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2027-01-11",
+          "scope": "all-day",
+          "quote": "休館日【成人の日】"
+        },
+        {
+          "date": "2027-01-12",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2027-01-16",
+          "scope": "pm",
+          "quote": "イベント準備のため午後は休館になります"
+        },
+        {
+          "date": "2027-01-26",
+          "scope": "all-day",
+          "quote": "休館日"
+        },
+        {
+          "date": "2027-01-31",
+          "scope": "all-day",
+          "quote": "休館日"
+        }
+      ],
+      "extractedAt": "2026-12-15T01:26:56.846Z"
     }
   ],
   "events": [
@@ -17185,8 +17307,948 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-04-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-04",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-04-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-04",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-05-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-05",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】 にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-05-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-05",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】 にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-05-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-05",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-06-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-06",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】 にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-06-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-06",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】 にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-06-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-06",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-07-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-07",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】 にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-07-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-07",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ブロックの日】 にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-07-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-07",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-08-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-08",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-08-ohanashikai",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-08",
+      "startTime": "10:45",
+      "title": "おはなしかい",
+      "description": "にこにこ身測ウィーク",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-08-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-08",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2027-01-08-warabeuta",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-08",
+      "startTime": "10:30",
+      "title": "わらべ歌とおはなし",
+      "description": "ボランティア「二水会」「おはなしの家」のみなさんのわらべ歌などを親子で一緒にお楽しみ下さい。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-09-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-09",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-09-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-09",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-09-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-09",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-10-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-10",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-10-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-10",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "にこにこ身測ウィーク",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-10-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-10",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2027-01-12-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-12",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-13-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-13",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-13-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-13",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-13-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-13",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2027-01-13-tsukutte-asobo",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-13",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "作ってあそぼう！",
+      "description": "お子さんと一緒にお絵かきやシールはりなど工作を楽しみましょう。1歳半～3歳未満の親子 ※申し込みは不要です",
+      "targetAge": "1歳半～3歳未満",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-14-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-14",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-14-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-14",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-14-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-14",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-15-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-15",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-15-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-15",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【ボールプールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-15-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-15",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-16-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-16",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "午前のみ",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-16-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-16",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-17-shinshun",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-17",
+      "startTime": "10:30",
+      "title": "新春お楽しみ会",
+      "description": "わくわくサンデー 午前の部 10:30〜（10:15開室）午後の部 13:30〜（13:15開室）楽しいプログラムを企画中です！",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-17-shinshun-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-17",
+      "startTime": "13:30",
+      "title": "新春お楽しみ会",
+      "description": "わくわくサンデー 午後の部",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-17-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-17",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2027-01-17-rhythm",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-17",
+      "startTime": "10:30",
+      "title": "リズムあそび",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-18-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-18",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-18-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-18",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-19-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-19",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-19-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-19",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-19-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-19",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-20-fureai",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-20",
+      "startTime": "10:30",
+      "title": "ふれあいあそび",
+      "description": "1歳以上のお友達が参加できます。今回は節分です。お楽しみに♪",
+      "targetAge": "1歳以上",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-20-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-20",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-20-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-20",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-21-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-21",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-21-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-21",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-21-happy-birthday",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-21",
+      "startTime": "10:30",
+      "title": "1月のハッピーバースデー",
+      "description": "お誕生月のお子さんのお祝いをします。1月のお誕生月のお子さんは、予めお申し込みください。受付は1/15（金）から20（水） 定員あり",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-21-ikujigakkyu",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-21",
+      "title": "育児学級",
+      "description": "午後。予約済の方",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-21-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-21",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-22-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-22",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-22-ohanashikai",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-22",
+      "startTime": "10:45",
+      "title": "おはなしかい",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-22-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-22",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-23-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-23",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-23-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-23",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-23-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-23",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2027-01-23-warabeuta",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-23",
+      "startTime": "10:30",
+      "title": "わらべ歌とおはなし",
+      "description": "ボランティア「二水会」「おはなしの家」のみなさんのわらべ歌などを親子で一緒にお楽しみ下さい。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-24-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-24",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】 バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-24-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-24",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】 バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-24-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-24",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-25-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-25",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】 バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-25-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-25",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "【プラレールの日】 バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-25-hokenshi",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-25",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "保健師さんとお話",
+      "description": "子育ての悩みや不安などを保健師さんに相談してみませんか。予約制 1/19（火）から受付します。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-25-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-25",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "omiya-2027-01-25-warabeuta",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-25",
+      "startTime": "10:30",
+      "title": "わらべ歌とおはなし",
+      "description": "ボランティア「二水会」「おはなしの家」のみなさんのわらべ歌などを親子で一緒にお楽しみ下さい。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-26-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-26",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-27-birthday",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-27",
+      "startTime": "10:30",
+      "title": "お誕生日会",
+      "description": "1月生まれのお友だちが参加できます。フットスタンプ（足形）をとりますので10:15分までにお越しください。バースデーフォトコーナー",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-27-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-27",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "description": "バースデーフォトコーナー",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-27-online-birthday",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-27",
+      "startTime": "14:30",
+      "title": "オンラインdeお誕生日会",
+      "description": "23日締切。参加希望の方はお問合せください。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-27-measurement",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-27",
+      "title": "すくすく測定",
+      "description": "身長・体重を測ってお子さんの成長を見守っていきましょう。1/21（木）から前日まで受付します。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-28-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-28",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-28-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-28",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-28-measurement",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-28",
+      "title": "すくすく測定",
+      "description": "身長・体重を測ってお子さんの成長を見守っていきましょう。1/21（木）から前日まで受付します。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-29-akachan-am",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-29",
+      "startTime": "10:30",
+      "title": "赤ちゃんサロン",
+      "description": "0歳のお友達が参加できます。ふれあい遊び、わらべ歌、絵本などを親子で楽しみましょう！身長、体重の計測も行います。持ち物：バスタオル",
+      "targetAge": "0歳",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-29-akachan-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-29",
+      "startTime": "14:00",
+      "title": "赤ちゃんサロン",
+      "description": "0歳のお友達が参加できます。ふれあい遊び、わらべ歌、絵本などを親子で楽しみましょう！身長、体重の計測も行います。持ち物：バスタオル",
+      "targetAge": "0歳",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-29-online",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-29",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "オンラインわくわくひろば",
+      "description": "支援センターになかなか来られない方とオンライン（zoom）でお会いできたらと思います。簡単な手あそびなどを一緒にしませんか。※1/26（火）より電話で受付します。",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-29-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-29",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
+    },
+    {
+      "id": "iwatsuki-2027-01-30-hiroba",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-30",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "iwatsuki-2027-01-30-hiroba-pm",
+      "centerId": "iwatsuki",
+      "sourceDocumentId": "iwatsuki-2027-01",
+      "date": "2027-01-30",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ひろば",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "omiya-2027-01-30-regular-hiroba",
+      "centerId": "omiya",
+      "sourceDocumentId": "omiya-2027-01",
+      "date": "2027-01-30",
+      "title": "わくわくひろば",
+      "description": "９：００～１２：００ / １３：００～１６：００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours"
     }
   ],
-  "generatedAt": "2026-11-27T01:38:53.337Z",
+  "generatedAt": "2026-12-15T01:26:57.108Z",
   "version": "1.0.0"
 }

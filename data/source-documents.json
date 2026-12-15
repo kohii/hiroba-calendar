@@ -422,6 +422,57 @@
     "extractedAt": "2026-11-21T13:37:56.300Z"
   },
   {
+    "id": "iwatsuki-2027-01",
+    "centerId": "iwatsuki",
+    "month": "2027-01",
+    "pdfUrl": "https://kawai-daynursery.jp/wp-content/uploads/2026/12/hina-202701.pdf",
+    "fetchedAt": "2026-12-15T01:18:00Z",
+    "sha256": "5ade0f265546680af8fd46f3409fdaa9053f0a23c15758b5fc9bac37acc2198b",
+    "closures": [
+      {
+        "date": "2027-01-01",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-02",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-03",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-11",
+        "scope": "all-day",
+        "quote": "休館日【成人の日】"
+      },
+      {
+        "date": "2027-01-12",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-16",
+        "scope": "pm",
+        "quote": "イベント準備のため午後は休館になります"
+      },
+      {
+        "date": "2027-01-26",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-31",
+        "scope": "all-day",
+        "quote": "休館日"
+      }
+    ],
+    "extractedAt": "2026-12-15T01:26:56.846Z"
+  },
+  {
     "id": "minami-2026-10",
     "centerId": "minami",
     "month": "2026-10",
@@ -1495,6 +1546,77 @@
       }
     ],
     "extractedAt": "2026-11-21T13:45:49.103Z"
+  },
+  {
+    "id": "omiya-2027-01",
+    "centerId": "omiya",
+    "month": "2027-01",
+    "pdfUrl": "https://www.wakaba-asunaro.jp/library/6662c3046985d13334e93bf0/6b1f6fe29749cdcebd0444ba.pdf",
+    "fetchedAt": "2026-12-15T01:18:00Z",
+    "sha256": "0ee1d296f97c7cd6af8c3b5a281e52fd0eca01d1ecf5996ea1d9e901c3c01f0c",
+    "closures": [
+      {
+        "date": "2027-01-01",
+        "scope": "all-day",
+        "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+      },
+      {
+        "date": "2027-01-02",
+        "scope": "all-day",
+        "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+      },
+      {
+        "date": "2027-01-03",
+        "scope": "all-day",
+        "quote": "12/29（火）～1/3（日）は年末年始のためお休みです"
+      },
+      {
+        "date": "2027-01-04",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-11",
+        "scope": "all-day",
+        "quote": "成人の日"
+      },
+      {
+        "date": "2027-01-18",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-21",
+        "scope": "pm",
+        "quote": "<午後> ★育児学級 予約済の方"
+      },
+      {
+        "date": "2027-01-25",
+        "scope": "pm",
+        "quote": "<午後> ★保健師さんとお話 予約制"
+      },
+      {
+        "date": "2027-01-27",
+        "scope": "all-day",
+        "quote": "★すくすく測定 予約制"
+      },
+      {
+        "date": "2027-01-28",
+        "scope": "all-day",
+        "quote": "★すくすく測定 予約制"
+      },
+      {
+        "date": "2027-01-29",
+        "scope": "pm",
+        "quote": "<午前> わくわくひろば <午後> ★オンライン"
+      },
+      {
+        "date": "2027-01-31",
+        "scope": "all-day",
+        "quote": "第5日曜日のためお休み"
+      }
+    ],
+    "extractedAt": "2026-12-15T01:26:56.943Z"
   },
   {
     "id": "seiga-2026-10",
