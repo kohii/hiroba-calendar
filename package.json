@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
-    "node": ">=26.13.1",
+    "node": ">=26.15.0",
     "pnpm": ">=12.16.1"
   },
   "scripts": {
@@ -28,12 +28,12 @@
     "day-summary": "node --experimental-strip-types scripts/day-summary.ts"
   },
   "dependencies": {
-    "astro": "7.4.14"
+    "astro": "7.5.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   }
 }
