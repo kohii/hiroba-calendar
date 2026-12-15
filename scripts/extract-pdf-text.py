@@ -2,9 +2,9 @@
 
 import re
 import sys
-from PyPDF2 import PdfReader
-from PyPDF2._cmap import build_char_map
-from PyPDF2.generic import FloatObject, NumberObject
+from pypdf import PdfReader
+from pypdf._cmap import get_encoding
+from pypdf.generic import FloatObject, NumberObject
 
 WEEKDAYS = ("月", "火", "水", "木", "金", "土", "日")
 DIGIT_TRANSLATION = str.maketrans("０１２３４５６７８９", "0123456789")
@@ -59,9 +59,8 @@ def load_fonts(resources):
         return loaded
     for name, font in font_dict.items():
         font = font.get_object()
-        shim = {"/Resources": {"/Font": {name: font}}}
         try:
-            _subtype, _space, encoding, mapping, _font = build_char_map(name, 200, shim)
+            encoding, mapping = get_encoding(font)
         except Exception:
             encoding, mapping = "utf-16-be", {}
         widths, default = width_map(font)
