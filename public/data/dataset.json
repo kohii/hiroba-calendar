@@ -2654,6 +2654,223 @@
         }
       ],
       "extractedAt": "2026-12-15T01:26:56.846Z"
+    },
+    {
+      "id": "urawa-2027-01",
+      "centerId": "urawa",
+      "month": "2027-01",
+      "pdfUrl": "https://www.urawanyuyouji.com/admin/wp-content/uploads/2026/12/202701_urawa.pdf",
+      "fetchedAt": "2026-12-19T01:13:00Z",
+      "sha256": "a86c1711c02089d834f6cb531e91c4dc3a0f622822dc4ef4a219da66cb8a4ca6",
+      "closures": [
+        {
+          "date": "2027-01-01",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2027-01-02",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2027-01-03",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2027-01-05",
+          "scope": "all-day",
+          "quote": "終日 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-06",
+          "scope": "all-day",
+          "quote": "終日 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-07",
+          "scope": "all-day",
+          "quote": "終日 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-08",
+          "scope": "am",
+          "quote": "午前 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-11",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2027-01-13",
+          "scope": "am",
+          "quote": "《午前》1・2歳児専用広場"
+        },
+        {
+          "date": "2027-01-13",
+          "scope": "pm",
+          "quote": "《午後》0歳児専用広場"
+        },
+        {
+          "date": "2027-01-17",
+          "scope": "am",
+          "quote": "午前 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-20",
+          "scope": "pm",
+          "quote": "午後 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-22",
+          "scope": "am",
+          "quote": "《午前》1・2歳児専用広場"
+        },
+        {
+          "date": "2027-01-24",
+          "scope": "am",
+          "quote": "午前 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-25",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2027-01-26",
+          "scope": "pm",
+          "quote": "《午後》0歳児専用広場"
+        },
+        {
+          "date": "2027-01-29",
+          "scope": "pm",
+          "quote": "午後 にこにこ広場 お休み"
+        },
+        {
+          "date": "2027-01-31",
+          "scope": "all-day",
+          "quote": "休館"
+        }
+      ],
+      "extractedAt": "2026-12-19T01:16:42.247Z"
+    },
+    {
+      "id": "minami-2027-01",
+      "centerId": "minami",
+      "month": "2027-01",
+      "pdfUrl": "https://www.urawanyuyouji.com/admin/wp-content/uploads/2026/12/202701_minami.pdf",
+      "fetchedAt": "2026-12-19T01:13:00Z",
+      "sha256": "1aa529b1a568b0ac204afcf85f324c3a062af893c1306f866cc58f256fda399e",
+      "closures": [
+        {
+          "date": "2027-01-01",
+          "scope": "all-day",
+          "quote": "年末年始休館（12/29～1/3）"
+        },
+        {
+          "date": "2027-01-02",
+          "scope": "all-day",
+          "quote": "年末年始休館（12/29～1/3）"
+        },
+        {
+          "date": "2027-01-03",
+          "scope": "all-day",
+          "quote": "年末年始休館（12/29～1/3）"
+        },
+        {
+          "date": "2027-01-05",
+          "scope": "am",
+          "quote": "午前0歳専用"
+        },
+        {
+          "date": "2027-01-06",
+          "scope": "all-day",
+          "quote": "終日測定のみ"
+        },
+        {
+          "date": "2027-01-07",
+          "scope": "am",
+          "quote": "11:00～にこにこ広場"
+        },
+        {
+          "date": "2027-01-11",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2027-01-12",
+          "scope": "am",
+          "quote": "午前行事のみ"
+        },
+        {
+          "date": "2027-01-13",
+          "scope": "all-day",
+          "quote": "終日測定のみ"
+        },
+        {
+          "date": "2027-01-14",
+          "scope": "am",
+          "quote": "午前1歳専用"
+        },
+        {
+          "date": "2027-01-15",
+          "scope": "am",
+          "quote": "11:00～にこにこ広場"
+        },
+        {
+          "date": "2027-01-17",
+          "scope": "am",
+          "quote": "午前行事のみ"
+        },
+        {
+          "date": "2027-01-18",
+          "scope": "am",
+          "quote": "午前2歳専用"
+        },
+        {
+          "date": "2027-01-20",
+          "scope": "all-day",
+          "quote": "終日測定のみ"
+        },
+        {
+          "date": "2027-01-21",
+          "scope": "am",
+          "quote": "11:00～にこにこ広場"
+        },
+        {
+          "date": "2027-01-22",
+          "scope": "pm",
+          "quote": "午後行事のみ"
+        },
+        {
+          "date": "2027-01-25",
+          "scope": "all-day",
+          "quote": "休館"
+        },
+        {
+          "date": "2027-01-27",
+          "scope": "am",
+          "quote": "11:00～にこにこ広場"
+        },
+        {
+          "date": "2027-01-28",
+          "scope": "pm",
+          "quote": "午後行事のみ"
+        },
+        {
+          "date": "2027-01-29",
+          "scope": "pm",
+          "quote": "午後行事のみ"
+        },
+        {
+          "date": "2027-01-31",
+          "scope": "all-day",
+          "quote": "休館"
+        }
+      ],
+      "extractedAt": "2026-12-19T01:17:20.255Z"
     }
   ],
   "events": [
@@ -17333,6 +17550,30 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-04-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-04",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "urawa-2027-01-04-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-04",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
       "id": "iwatsuki-2027-01-05-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2027-01",
@@ -17357,6 +17598,32 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-05-0sai-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-05",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "0歳さんの広場",
+      "description": "看護師による育児相談あり（相談のみ予約：4組、①9:00～②9:45～③10:30～④11:15～）。経験豊かな保育園看護師による育児相談を行います。相談室にて行います。（1組30分程度）広場で遊んでいただきながら、順番が来ましたらお声がけします。",
+      "targetAge": "0歳",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-05-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-05",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-05-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17366,6 +17633,34 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-05-2sai-measurement",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-05",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "身体測定",
+      "description": "2歳児専用。フェイスタオルをご持参ください。年齢別に測定日が決まっていますが、3歳未満のごきょうだいは一緒に測定できます。",
+      "targetAge": "2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-05-2sai-measurement-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-05",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "身体測定",
+      "description": "2歳児専用。フェイスタオルをご持参ください。",
+      "targetAge": "2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
     },
     {
       "id": "iwatsuki-2027-01-06-hiroba",
@@ -17392,6 +17687,34 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-06-0sai-measurement",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-06",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "0歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。（今月は保健センター共催の育児相談会はありません。）",
+      "targetAge": "0歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-06-0sai-measurement-pm",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-06",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "0歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "0歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-06-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17401,6 +17724,34 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-06-1sai-measurement",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-06",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "身体測定",
+      "description": "1歳児専用。フェイスタオルをご持参ください。年齢別に測定日が決まっていますが、3歳未満のごきょうだいは一緒に測定できます。",
+      "targetAge": "1歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-06-1sai-measurement-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-06",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "身体測定",
+      "description": "1歳児専用。フェイスタオルをご持参ください。",
+      "targetAge": "1歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
     },
     {
       "id": "iwatsuki-2027-01-07-hiroba",
@@ -17427,6 +17778,43 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-07-eigo",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-07",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "えいごであそぼう",
+      "description": "ラフィンイングリッシュスクールの先生と一緒に楽しく英語で遊びませんか？歌やお話で英語に触れる体験を楽しんでみたい方はご参加ください。11:00～にこにこ広場",
+      "targetAge": "2歳対象",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-07-hiroba-11am",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-07",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "にこにこ広場",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-07-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-07",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-07-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17436,6 +17824,48 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-07-0sai-measurement",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-07",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "身体測定",
+      "description": "0歳児専用。フェイスタオルをご持参ください。年齢別に測定日が決まっていますが、3歳未満のごきょうだいは一緒に測定できます。",
+      "targetAge": "0歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-07-0sai-measurement-pm",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-07",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "身体測定",
+      "description": "0歳児専用。フェイスタオルをご持参ください。",
+      "targetAge": "0歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-07-kangoshi-soudan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-07",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "看護師育児相談",
+      "description": "相談室にて。保育園での豊かな経験をもつ看護師が相談に応じます。おひとり30分。先着3組。",
+      "capacity": 3,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
     },
     {
       "id": "iwatsuki-2027-01-08-hiroba-pm",
@@ -17462,6 +17892,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-08-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-08",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-08-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17481,6 +17923,31 @@
       "title": "わらべ歌とおはなし",
       "description": "ボランティア「二水会」「おはなしの家」のみなさんのわらべ歌などを親子で一緒にお楽しみ下さい。",
       "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-08-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-08",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "urawa-2027-01-08-sunsun-salon",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-08",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "サンサンサロン",
+      "description": "公認心理士・発達心理学講師・子育て支援員に相談をされたことのある方や、発達に不安や心配のあるお子さんとご家族は、ふれあいの場としてお気軽にご利用ください。ゆったりと遊びながら安心して過ごせるように子育て支援員が寄り添います。",
+      "reservationRequired": true,
       "kind": "event",
       "origin": "extracted"
     },
@@ -17509,6 +17976,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-09-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-09",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-09-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17518,6 +17997,18 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-09-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-09",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-10-hiroba",
@@ -17544,6 +18035,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-10-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-10",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-10-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17555,6 +18058,43 @@
       "origin": "regular-hours"
     },
     {
+      "id": "urawa-2027-01-10-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-10",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "minami-2027-01-12-hajime",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-12",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "はじめのいっぽ",
+      "description": "センターに遊びに行ってみたいけど不安だなと感じている方、いっぽ踏み出してみませんか？初めての方同士のおしゃべりやふれあい遊びなどを楽しみましょう。広場のご利用が初めての方対象",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-12-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-12",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-12-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17564,6 +18104,18 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-12-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-12",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-13-hiroba",
@@ -17587,6 +18139,34 @@
       "title": "ひろば",
       "description": "【ボールプールの日】",
       "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-13-1sai-measurement",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-13",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "1歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "1歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-13-1sai-measurement-pm",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-13",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "1歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "1歳",
+      "reservationRequired": false,
+      "kind": "event",
       "origin": "extracted"
     },
     {
@@ -17615,6 +18195,47 @@
       "origin": "extracted"
     },
     {
+      "id": "urawa-2027-01-13-0sai-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-13",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "0歳児専用広場",
+      "description": "おっぱい相談あり（予約制：助産師による相談、先着4組、おひとり15分、14:30～15:30）",
+      "targetAge": "0歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-13-12sai-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-13",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "1・2歳児専用広場",
+      "targetAge": "1・2歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-13-oppai-soudan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-13",
+      "startTime": "14:30",
+      "endTime": "15:30",
+      "title": "おっぱい相談",
+      "description": "助産師による相談。先着4組、おひとり15分。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "iwatsuki-2027-01-14-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2027-01",
@@ -17639,6 +18260,31 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-14-1sai-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-14",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "1歳さんの広場",
+      "targetAge": "1歳",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-14-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-14",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-14-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17648,6 +18294,18 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-14-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-14",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-15-hiroba",
@@ -17674,6 +18332,43 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-15-chiiku",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-15",
+      "startTime": "09:30",
+      "endTime": "10:00",
+      "title": "親子で知育遊び",
+      "description": "メーデルランドの先生と一緒に親子体操、歌、フラッシュカードなどの遊びを通して、人間形成のもっとも大切なこの時期にできる教育を体験してみませんか。11:00～にこにこ広場",
+      "targetAge": "歩行可能なお子さん対象",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-15-hiroba-11am",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-15",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "にこにこ広場",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-15-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-15",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-15-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17683,6 +18378,32 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-15-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-15",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "urawa-2027-01-15-warabeuta",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-15",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "title": "親子でわらべうた",
+      "description": "おはなしサークルの方によるわらべうたと、おはなしの読み聞かせです。0～2歳児",
+      "targetAge": "0～2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
     },
     {
       "id": "iwatsuki-2027-01-16-hiroba",
@@ -17697,6 +18418,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-16-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-16",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-16-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17706,6 +18439,18 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-16-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-16",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-17-shinshun",
@@ -17732,6 +18477,31 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-17-oukyu",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-17",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "パパ＆ママ応急手当親子講習",
+      "description": "さいたま市消防局主催。詳細・ご予約はさいたま市ホームページをご覧ください。＊予約時に申請されたお名前の方のみの入館となります。受付終了しました。",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-17-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-17",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-17-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17752,6 +18522,33 @@
       "reservationRequired": false,
       "kind": "event",
       "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-17-papa-no-jikan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-17",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "パパのじかん「パパのベビーダンス」",
+      "description": "パパが赤ちゃんを抱っこ紐で抱っこして、音楽に合わせてステップを踏みます。親子のふれあいや寝かしつけに効果的です。運動できる服装でおこしください。【持ち物】抱っこ紐、体温計、バスタオル、水分補給の水。3か月～12か月、先着20組。",
+      "targetAge": "3か月～12か月",
+      "capacity": 20,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-17-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-17",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-18-hiroba",
@@ -17776,6 +18573,43 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-18-2sai-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-18",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "2歳さんの広場",
+      "targetAge": "2歳",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-18-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-18",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "urawa-2027-01-18-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-18",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
       "id": "iwatsuki-2027-01-19-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2027-01",
@@ -17798,6 +18632,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-19-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-19",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-19-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17807,6 +18653,18 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-19-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-19",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-20-fureai",
@@ -17833,6 +18691,34 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-20-2sai-measurement",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-20",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "2歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "2歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-20-2sai-measurement-pm",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-20",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "title": "2歳身体測定",
+      "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
+      "targetAge": "2歳",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-20-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17842,6 +18728,33 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-20-baby-rythmique",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-20",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "ベビーリトミック・ベビーマッサージ",
+      "description": "ベビーマッサージインストラクターによる、ピアノの音に合わせて体を動かすリトミックや成長促進に役立つマッサージです。床に敷くタオルをご持参ください。0歳児、初めての方限定、先着25組。",
+      "targetAge": "0歳児",
+      "capacity": 25,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-20-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-20",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-21-hiroba",
@@ -17863,6 +18776,42 @@
       "endTime": "16:00",
       "title": "ひろば",
       "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-21-hiroba-11am",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-21",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "にこにこ広場",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-21-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-21",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minami-2027-01-21-warabeuta",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-21",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "わらべ唄とお話会",
+      "description": "お話サークルの方に、わらべ唄と絵本の読み聞かせをしていただきます。11:00～にこにこ広場",
+      "reservationRequired": false,
+      "kind": "event",
       "origin": "extracted"
     },
     {
@@ -17900,6 +18849,32 @@
       "origin": "regular-hours"
     },
     {
+      "id": "urawa-2027-01-21-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-21",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "urawa-2027-01-21-tagengo",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-21",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "title": "親子で遊ぼう♪多言語",
+      "description": "いろいろな国の歌や踊り、手遊びなどで多言語に親しみましょう！多言語堪能な方の参加も大歓迎です！0～2歳児",
+      "targetAge": "0～2歳児",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "iwatsuki-2027-01-22-hiroba-pm",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2027-01",
@@ -17922,6 +18897,48 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-22-kokkaku-1",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-22",
+      "startTime": "13:15",
+      "endTime": "13:45",
+      "title": "産後ママの骨格ケア",
+      "description": "授乳と抱っこで肩や腰がつらい、産後の体系も気になるママ向け。忙しくて自分のことは後回しになっているママへ、疲れていても時間がなくてもできる骨格を整えるセルフケアをお伝えします。快適な体でご機嫌に子育てを楽しもう！初めての方。",
+      "targetAge": "0歳対象",
+      "capacity": 10,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-22-kokkaku-2",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-22",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "title": "産後ママの骨格ケア",
+      "description": "授乳と抱っこで肩や腰がつらい、産後の体系も気になるママ向け。忙しくて自分のことは後回しになっているママへ、疲れていても時間がなくてもできる骨格を整えるセルフケアをお伝えします。快適な体でご機嫌に子育てを楽しもう！初めての方。",
+      "targetAge": "0歳対象",
+      "capacity": 10,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-22-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-22",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-22-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17931,6 +18948,32 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-22-12sai-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-22",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "1・2歳児専用広場 乗り物の日",
+      "description": "乗用玩具を出します。1・2歳児",
+      "targetAge": "1・2歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-22-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-22",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-23-hiroba",
@@ -17957,6 +19000,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-23-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-23",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-23-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17978,6 +19033,18 @@
       "reservationRequired": false,
       "kind": "event",
       "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-23-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-23",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-24-hiroba",
@@ -18004,6 +19071,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-24-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-24",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-24-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18013,6 +19092,33 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-24-papa-sunday",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-24",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "title": "パパサンデー「パパと一緒にヨガ」",
+      "description": "楽しく身体を動かしながらリフレッシュしましょう。日頃の運動不足を解消しませんか？ご家族で参加できます。ヨガマットか床に敷くタオルをご持参ください。0～2歳児、先着20組。",
+      "targetAge": "0～2歳児",
+      "capacity": 20,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-24-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-24",
+      "title": "にこにこ広場",
+      "description": "午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-25-hiroba",
@@ -18075,6 +19181,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-26-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-26",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-26-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18084,6 +19202,46 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-26-0sai-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-26",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "0歳児専用広場",
+      "description": "気持ちのいい抱っこから始まる赤ちゃん何でも相談あり（予約制：助産師による相談、先着4組、おひとり30分、13:00～15:00）",
+      "targetAge": "0歳児",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-26-akachan-soudan",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-26",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "title": "気持ちのいい抱っこから始まる赤ちゃん何でも相談",
+      "description": "助産師による相談。先着4組、おひとり30分。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-26-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-26",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-27-birthday",
@@ -18122,6 +19280,42 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-27-akachan-ohanashi",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-27",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "あかちゃんお話会",
+      "description": "武蔵浦和図書館共催。パネルシアターや絵本の読み聞かせなどをしていただきます。11:00～にこにこ広場",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-27-hiroba-11am",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-27",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "にこにこ広場",
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-27-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-27",
+      "title": "にこにこ広場",
+      "description": "13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-27-measurement",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18131,6 +19325,18 @@
       "reservationRequired": true,
       "kind": "event",
       "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-27-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-27",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-28-hiroba",
@@ -18155,6 +19361,46 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-28-ehon",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-28",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "あかちゃん絵本読み聞かせ",
+      "description": "絵本の会「とまと」の方々に、楽しく絵本の読み聞かせをしていただきます。",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-28-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-28",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minami-2027-01-28-zoom-massage",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-28",
+      "startTime": "14:00",
+      "endTime": "14:30",
+      "title": "Zoom ベビーマッサージ",
+      "description": "ご自宅でゆったりとお子さんとの触れ合いを楽しんでみませんか？広場のマッサージとはまた違ったプログラムとなります。参加されたことのある方もオンラインが初めての方でも何度でも大丈夫です♪",
+      "targetAge": "0歳対象",
+      "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-28-measurement",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18164,6 +19410,18 @@
       "reservationRequired": true,
       "kind": "event",
       "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-28-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-28",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
       "id": "iwatsuki-2027-01-29-akachan-am",
@@ -18187,6 +19445,48 @@
       "title": "赤ちゃんサロン",
       "description": "0歳のお友達が参加できます。ふれあい遊び、わらべ歌、絵本などを親子で楽しみましょう！身長、体重の計測も行います。持ち物：バスタオル",
       "targetAge": "0歳",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-29-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-29",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "minami-2027-01-29-zoom-touch-1",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-29",
+      "startTime": "14:00",
+      "endTime": "14:30",
+      "title": "Zoom あかちゃんの『自律神経』と心をゆるめるタッチケア",
+      "description": "あかちゃんが安心してリラックスできる鍵は『自律神経』にあります。緊張しやすい子や反りが強い子への関わり方のヒントをはじめ、親子の心がふっと軽くなるやさしいふれあい方をお話しします。お気軽にご参加ください。",
+      "targetAge": "0歳対象",
+      "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "minami-2027-01-29-zoom-touch-2",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-29",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Zoom あかちゃんの『自律神経』と心をゆるめるタッチケア",
+      "description": "あかちゃんが安心してリラックスできる鍵は『自律神経』にあります。緊張しやすい子や反りが強い子への関わり方のヒントをはじめ、親子の心がふっと軽くなるやさしいふれあい方をお話しします。お気軽にご参加ください。",
+      "targetAge": "0歳対象",
+      "capacity": 5,
       "reservationRequired": true,
       "kind": "event",
       "origin": "extracted"
@@ -18216,6 +19516,46 @@
       "origin": "regular-hours"
     },
     {
+      "id": "urawa-2027-01-29-minna-no-oheya-1",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-29",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "title": "みんなのお部屋",
+      "description": "オンラインのみ（Zoom）。①パパ・ママ・ボランティアさんが主役！広場を一緒に盛り上げてくださる方大募集！楽器の演奏・離乳食講座等、大歓迎です。行事の打ち合わせを行います。まずは、お電話にてボランティア登録の詳細をお伝えいたします。各回先着4組。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-29-minna-no-oheya-2",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-29",
+      "startTime": "14:45",
+      "endTime": "15:45",
+      "title": "みんなのお部屋",
+      "description": "オンラインのみ（Zoom）。②利用者様からのリクエストで、これからあかちゃんを迎える「プレパパ＆ママの会」を開催します。日常のことやこんな時どうしてる？など皆で共有しませんか。各回先着4組。",
+      "capacity": 4,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "urawa-2027-01-29-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-29",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
       "id": "iwatsuki-2027-01-30-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2027-01",
@@ -18238,6 +19578,18 @@
       "origin": "extracted"
     },
     {
+      "id": "minami-2027-01-30-regular-hiroba",
+      "centerId": "minami",
+      "sourceDocumentId": "minami-2027-01",
+      "date": "2027-01-30",
+      "title": "にこにこ広場",
+      "description": "9：00～ 12：00 13： 00～ 16：00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳の親子"
+    },
+    {
       "id": "omiya-2027-01-30-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18247,8 +19599,20 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "urawa-2027-01-30-regular-hiroba",
+      "centerId": "urawa",
+      "sourceDocumentId": "urawa-2027-01",
+      "date": "2027-01-30",
+      "title": "にこにこ広場",
+      "description": "午前9:00～１２:００ 午後13:00～１６:００",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０・１・２歳のお子さんと保護者"
     }
   ],
-  "generatedAt": "2026-12-15T01:26:57.108Z",
+  "generatedAt": "2026-12-19T01:17:20.421Z",
   "version": "1.0.0"
 }
