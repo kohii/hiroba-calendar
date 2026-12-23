@@ -2871,6 +2871,172 @@
         }
       ],
       "extractedAt": "2026-12-19T01:17:20.255Z"
+    },
+    {
+      "id": "nishi-2027-01",
+      "centerId": "nishi",
+      "month": "2027-01",
+      "pdfUrl": "https://seisinkai.ed.jp/wp-content/uploads/2026/12/令和8年度1月カレンダー.pdf",
+      "fetchedAt": "2026-12-23T01:22:00Z",
+      "sha256": "e7f6c092f9b88adb2bcc781fa7984da0c4b4c0cd743d3f5bcb26c6f7cb3b9341",
+      "closures": [
+        {
+          "date": "2027-01-01",
+          "scope": "all-day",
+          "quote": "年末年始 閉室日"
+        },
+        {
+          "date": "2027-01-02",
+          "scope": "all-day",
+          "quote": "年末年始 閉室日"
+        },
+        {
+          "date": "2027-01-03",
+          "scope": "all-day",
+          "quote": "年末年始 閉室日"
+        },
+        {
+          "date": "2027-01-04",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
+        },
+        {
+          "date": "2027-01-05",
+          "scope": "am",
+          "quote": "みんなのひろば 9:00～12:00 ※職員会議の為、10:15からの入室・電話対応となっております。"
+        },
+        {
+          "date": "2027-01-06",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 身体測定 ※バスタオル持参 13:00～16:00"
+        },
+        {
+          "date": "2027-01-07",
+          "scope": "all-day",
+          "quote": "閉室日"
+        },
+        {
+          "date": "2027-01-08",
+          "scope": "am",
+          "quote": "作って遊ぼう！『今年の干支の羊を作ろう』10:00～12:00 ※10:15開始"
+        },
+        {
+          "date": "2027-01-08",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "scope": "am",
+          "quote": "三世代交流会「故郷のお正月料理教えてください」おじい様・おばあ様のご参加大歓迎‼ 10:15～12:00"
+        },
+        {
+          "date": "2027-01-11",
+          "scope": "all-day",
+          "quote": "成人の日"
+        },
+        {
+          "date": "2027-01-12",
+          "scope": "am",
+          "quote": "歯科衛生士講座 シリーズ「歯並びについてⅡ」10:00～12:00 ※10:15開始"
+        },
+        {
+          "date": "2027-01-12",
+          "scope": "pm",
+          "quote": "ももちゃんタイム『あかちゃんの発達講座Ⅰ』対象：寝返り前まで 13:00～16:00 ※13:15開始"
+        },
+        {
+          "date": "2027-01-13",
+          "scope": "pm",
+          "quote": "1歳児ランド 1歳以上～2歳未満 13:00～16:00"
+        },
+        {
+          "date": "2027-01-14",
+          "scope": "am",
+          "quote": "もぐもぐ教室 幼児食・材料費徴収 (食器・食具持参) 10:30～11:30 ※10:15入室"
+        },
+        {
+          "date": "2027-01-14",
+          "scope": "pm",
+          "quote": "みんなのひろば 13:30～16:00"
+        },
+        {
+          "date": "2027-01-15",
+          "scope": "pm",
+          "quote": "ももちゃんタイム ママのストレッチ 13:00～16:00 ※13:15開始"
+        },
+        {
+          "date": "2027-01-18",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
+        },
+        {
+          "date": "2027-01-19",
+          "scope": "am",
+          "quote": "英語で楽しくリトミック♪ 10:00～12:00 ※10:15開始 ★対象：6か月以上"
+        },
+        {
+          "date": "2027-01-20",
+          "scope": "am",
+          "quote": "英語であそぼ！ 10:00～12:00 ※10:15 開始 ※年齢制限なし"
+        },
+        {
+          "date": "2027-01-20",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
+        },
+        {
+          "date": "2027-01-21",
+          "scope": "all-day",
+          "quote": "閉室日"
+        },
+        {
+          "date": "2027-01-22",
+          "scope": "pm",
+          "quote": "わらべうたベビーマッサージ 対象：2か月～歩行開始前まで 13:00～16:00 ※13:15開始"
+        },
+        {
+          "date": "2027-01-25",
+          "scope": "am",
+          "quote": "ケンちゃんじいちゃんと福話来さん 10:00～12:00 ※10:15開始 オンラインあり"
+        },
+        {
+          "date": "2027-01-25",
+          "scope": "pm",
+          "quote": "ももちゃんタイム ねんねのあかちゃん👶＋ピヨピヨランド 13:00～16:00"
+        },
+        {
+          "date": "2027-01-26",
+          "scope": "am",
+          "quote": "1月生まれのお誕生日会🍰＆ハーフバースデー 10:00～11:30 ※10:15開始"
+        },
+        {
+          "date": "2027-01-27",
+          "scope": "pm",
+          "quote": "ももちゃんタイム ハイハイ競争 ハイハイ以外のお友達もOKです。 13:00～16:00 ※13:20開始"
+        },
+        {
+          "date": "2027-01-28",
+          "scope": "am",
+          "quote": "世界のことばでこんにちは！ 10:00～12:00 ※10:15開始"
+        },
+        {
+          "date": "2027-01-28",
+          "scope": "pm",
+          "quote": "1歳児ランド 1歳以上～2歳未満 13:00～16:00"
+        },
+        {
+          "date": "2027-01-29",
+          "scope": "pm",
+          "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
+        },
+        {
+          "date": "2027-01-31",
+          "scope": "all-day",
+          "quote": "閉室日"
+        }
+      ],
+      "extractedAt": "2026-12-23T02:02:23.035Z"
     }
   ],
   "events": [
@@ -17562,6 +17728,31 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-04-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-04",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-04-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-04",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "urawa-2027-01-04-regular-hiroba",
       "centerId": "urawa",
       "sourceDocumentId": "urawa-2027-01",
@@ -17622,6 +17813,32 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2027-01-05-morning-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-05",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "みんなのひろば",
+      "description": "※職員会議の為、10:15からの入室・電話対応となっております。",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-05-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-05",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
     },
     {
       "id": "omiya-2027-01-05-regular-hiroba",
@@ -17713,6 +17930,46 @@
       "reservationRequired": false,
       "kind": "event",
       "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-06-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-06",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "description": "身体測定 ※バスタオル持参",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-06-morning-measurement",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-06",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "みんなのひろば・身体測定",
+      "description": "身体測定あり",
+      "targetAge": "1歳3か月以上",
+      "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-06-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-06",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
     },
     {
       "id": "omiya-2027-01-06-regular-hiroba",
@@ -17904,6 +18161,31 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-08-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-08",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-08-craft",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-08",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "作って遊ぼう！『今年の干支の羊を作ろう』",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-08-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -17988,6 +18270,18 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-09-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-09",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "omiya-2027-01-09-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18047,6 +18341,31 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-10-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-10",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "nishi-2027-01-10-sandaisei",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-10",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "三世代交流会「故郷のお正月料理教えてください」",
+      "description": "おじい様・おばあ様のご参加大歓迎‼",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-10-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18093,6 +18412,31 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2027-01-12-afternoon-momochan-dev",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-12",
+      "startTime": "13:15",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム『あかちゃんの発達講座Ⅰ』",
+      "targetAge": "寝返り前まで",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-12-dental",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-12",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "歯科衛生士講座 シリーズ「歯並びについてⅡ」",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
     },
     {
       "id": "omiya-2027-01-12-regular-hiroba",
@@ -18168,6 +18512,31 @@
       "reservationRequired": false,
       "kind": "event",
       "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-13-afternoon-1sai",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-13",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "1歳児ランド",
+      "targetAge": "1歳以上～2歳未満",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-13-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-13",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
     },
     {
       "id": "omiya-2027-01-13-regular-hiroba",
@@ -18285,6 +18654,33 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-14-afternoon-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-14",
+      "startTime": "13:30",
+      "endTime": "16:00",
+      "title": "みんなのひろば",
+      "description": "13:30～16:00",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-14-mogumogu",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-14",
+      "startTime": "10:30",
+      "endTime": "11:30",
+      "title": "もぐもぐ教室",
+      "description": "幼児食・材料費徴収 (食器・食具持参) 10:15入室",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-14-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18369,6 +18765,31 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-15-afternoon-momochan-stretch",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-15",
+      "startTime": "13:15",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム ママのストレッチ",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-15-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-15",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "omiya-2027-01-15-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -18428,6 +18849,18 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2027-01-16-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-16",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
     },
     {
       "id": "omiya-2027-01-16-regular-hiroba",
@@ -18500,6 +18933,18 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2027-01-17-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-17",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
     },
     {
       "id": "omiya-2027-01-17-regular-hiroba",
@@ -18598,6 +19043,31 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-18-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-18",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-18-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-18",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "urawa-2027-01-18-regular-hiroba",
       "centerId": "urawa",
       "sourceDocumentId": "urawa-2027-01",
@@ -18642,6 +19112,31 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2027-01-19-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-19",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "nishi-2027-01-19-rythmique",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-19",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "英語で楽しくリトミック♪",
+      "targetAge": "6か月以上",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
     },
     {
       "id": "omiya-2027-01-19-regular-hiroba",
@@ -18715,6 +19210,31 @@
       "description": "測定後遊ぶことはできません。3歳未満のごきょうだいは一緒に測定できます。タオルをお持ちください。",
       "targetAge": "2歳",
       "reservationRequired": false,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-20-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-20",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-20-eigo",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-20",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "英語であそぼ！",
+      "reservationRequired": true,
       "kind": "event",
       "origin": "extracted"
     },
@@ -18939,6 +19459,31 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-22-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-22",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
+      "id": "nishi-2027-01-22-warabeuta",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-22",
+      "startTime": "13:15",
+      "endTime": "16:00",
+      "title": "わらべうたベビーマッサージ",
+      "targetAge": "2か月～歩行開始前まで",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-22-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -19012,6 +19557,18 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-23-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-23",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "omiya-2027-01-23-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -19083,6 +19640,18 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-24-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-24",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "omiya-2027-01-24-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -19145,6 +19714,32 @@
       "origin": "extracted"
     },
     {
+      "id": "nishi-2027-01-25-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-25",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム ねんねのあかちゃん👶＋ピヨピヨランド",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-25-ken-chan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-25",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "ケンちゃんじいちゃんと福話来さん",
+      "description": "オンラインあり",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
       "id": "omiya-2027-01-25-hokenshi",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -19191,6 +19786,30 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳の親子"
+    },
+    {
+      "id": "nishi-2027-01-26-birthday",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-26",
+      "startTime": "10:15",
+      "endTime": "11:30",
+      "title": "1月生まれのお誕生日会🍰＆ハーフバースデー",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-26-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-26",
+      "title": "みんなのひろば",
+      "description": "午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
     },
     {
       "id": "omiya-2027-01-26-regular-hiroba",
@@ -19316,6 +19935,32 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-27-afternoon-momochan-haihai",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-27",
+      "startTime": "13:20",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム ハイハイ競争",
+      "description": "ハイハイ以外のお友達もOKです。",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-27-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-27",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "omiya-2027-01-27-measurement",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -19396,6 +20041,31 @@
       "description": "ご自宅でゆったりとお子さんとの触れ合いを楽しんでみませんか？広場のマッサージとはまた違ったプログラムとなります。参加されたことのある方もオンラインが初めての方でも何度でも大丈夫です♪",
       "targetAge": "0歳対象",
       "capacity": 5,
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-28-afternoon-1sai",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-28",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "1歳児ランド",
+      "targetAge": "1歳以上～2歳未満",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-28-world-language",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-28",
+      "startTime": "10:15",
+      "endTime": "12:00",
+      "title": "世界のことばでこんにちは！",
       "reservationRequired": true,
       "kind": "event",
       "origin": "extracted"
@@ -19490,6 +20160,31 @@
       "reservationRequired": true,
       "kind": "event",
       "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-29-afternoon-momochan",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-29",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "title": "ももちゃんタイム",
+      "targetAge": "1歳2か月迄",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
+      "id": "nishi-2027-01-29-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-29",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
     },
     {
       "id": "omiya-2027-01-29-online",
@@ -19590,6 +20285,18 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-30-regular-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-30",
+      "title": "みんなのひろば",
+      "description": "午前9:00～12:00 午後13:00～16:00",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "regular-hours",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )"
+    },
+    {
       "id": "omiya-2027-01-30-regular-hiroba",
       "centerId": "omiya",
       "sourceDocumentId": "omiya-2027-01",
@@ -19613,6 +20320,6 @@
       "targetAge": "０・１・２歳のお子さんと保護者"
     }
   ],
-  "generatedAt": "2026-12-19T01:17:20.421Z",
+  "generatedAt": "2026-12-23T02:02:23.209Z",
   "version": "1.0.0"
 }
