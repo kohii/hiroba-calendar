@@ -2901,6 +2901,11 @@
           "quote": "ももちゃんタイム 1歳2か月迄 13:00～16:00"
         },
         {
+          "date": "2027-01-05",
+          "scope": "am",
+          "quote": "みんなのひろば 9:00～12:00 ※職員会議の為、10:15からの入室・電話対応となっております。"
+        },
+        {
           "date": "2027-01-06",
           "scope": "pm",
           "quote": "ももちゃんタイム 1歳2か月迄 身体測定 ※バスタオル持参 13:00～16:00"
@@ -3031,7 +3036,7 @@
           "quote": "閉室日"
         }
       ],
-      "extractedAt": "2026-12-23T01:54:31.054Z"
+      "extractedAt": "2026-12-23T02:02:23.035Z"
     }
   ],
   "events": [
@@ -17810,12 +17815,26 @@
       "targetAge": "０・１・２歳の親子"
     },
     {
+      "id": "nishi-2027-01-05-morning-hiroba",
+      "centerId": "nishi",
+      "sourceDocumentId": "nishi-2027-01",
+      "date": "2027-01-05",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "title": "みんなのひろば",
+      "description": "※職員会議の為、10:15からの入室・電話対応となっております。",
+      "targetAge": "０～３歳未満 (３歳を迎えた年の３月まで利用可 )",
+      "reservationRequired": false,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "nishi-2027-01-05-regular-hiroba",
       "centerId": "nishi",
       "sourceDocumentId": "nishi-2027-01",
       "date": "2027-01-05",
       "title": "みんなのひろば",
-      "description": "午前9:00～12:00 午後13:00～16:00",
+      "description": "午後13:00～16:00",
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours",
@@ -20301,6 +20320,6 @@
       "targetAge": "０・１・２歳のお子さんと保護者"
     }
   ],
-  "generatedAt": "2026-12-23T01:54:31.220Z",
+  "generatedAt": "2026-12-23T02:02:23.209Z",
   "version": "1.0.0"
 }
