@@ -228,6 +228,22 @@
     ]
   },
   {
+    "id": "minuma-2027-01-13-minna-am",
+    "centerId": "minuma",
+    "sourceDocumentId": "minuma-2027-01",
+    "date": "2027-01-13",
+    "startTime": "09:30",
+    "endTime": "11:30",
+    "title": "みんなの時間",
+    "description": "※13日（水）午前は要予約です",
+    "reservationRequired": true,
+    "tags": [
+      "予約制"
+    ],
+    "kind": "hiroba",
+    "origin": "extracted"
+  },
+  {
     "id": "minuma-2027-01-13-momo",
     "centerId": "minuma",
     "sourceDocumentId": "minuma-2027-01",
@@ -237,7 +253,7 @@
     "origin": "extracted",
     "startTime": "10:00",
     "endTime": "11:30",
-    "description": "日々の子育ての中での様々なできごとや気持ちを、ゆっくり話したり聴いたりしあえる時間。来室＋Zoom。※13日（水）午前は要予約",
+    "description": "日々の子育ての中での様々なできごとや気持ちを、ゆっくり話したり聴いたりしあえる時間。来室＋Zoom",
     "reservationRequired": true,
     "tags": [
       "子育てサロン",

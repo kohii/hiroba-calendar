@@ -3153,7 +3153,7 @@
           "quote": "休室日"
         }
       ],
-      "extractedAt": "2026-12-27T01:28:28.494Z"
+      "extractedAt": "2026-12-27T01:35:17.951Z"
     },
     {
       "id": "seiga-2027-01",
@@ -19335,6 +19335,22 @@
       "origin": "extracted"
     },
     {
+      "id": "minuma-2027-01-13-minna-am",
+      "centerId": "minuma",
+      "sourceDocumentId": "minuma-2027-01",
+      "date": "2027-01-13",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "title": "みんなの時間",
+      "description": "※13日（水）午前は要予約です",
+      "reservationRequired": true,
+      "tags": [
+        "予約制"
+      ],
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "minuma-2027-01-13-minna-pm",
       "centerId": "minuma",
       "sourceDocumentId": "minuma-2027-01",
@@ -19356,7 +19372,7 @@
       "origin": "extracted",
       "startTime": "10:00",
       "endTime": "11:30",
-      "description": "日々の子育ての中での様々なできごとや気持ちを、ゆっくり話したり聴いたりしあえる時間。来室＋Zoom。※13日（水）午前は要予約",
+      "description": "日々の子育ての中での様々なできごとや気持ちを、ゆっくり話したり聴いたりしあえる時間。来室＋Zoom",
       "reservationRequired": true,
       "tags": [
         "子育てサロン",
@@ -22672,6 +22688,6 @@
       "targetAge": "乳幼児親子"
     }
   ],
-  "generatedAt": "2026-12-27T01:28:28.777Z",
+  "generatedAt": "2026-12-27T01:35:18.080Z",
   "version": "1.0.0"
 }
