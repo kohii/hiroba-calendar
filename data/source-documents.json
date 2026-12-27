@@ -319,6 +319,52 @@
     "extractedAt": "2026-11-27T01:35:16.561Z"
   },
   {
+    "id": "ipalette-2027-01",
+    "centerId": "ipalette",
+    "month": "2027-01",
+    "pdfUrl": "https://www.i-palette.com/wp/wp-content/uploads/2026/12/2027-01-i-palette-news.pdf",
+    "fetchedAt": "2026-12-25T00:00:00Z",
+    "sha256": "3b32c66336973735291dd9b5b0bbb3f779081520b0626ea4f603fdca75f3742c",
+    "closures": [
+      {
+        "date": "2027-01-01",
+        "scope": "all-day",
+        "quote": "元旦"
+      },
+      {
+        "date": "2027-01-02",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-03",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-06",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-13",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-20",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-27",
+        "scope": "all-day",
+        "quote": "休館日"
+      }
+    ],
+    "extractedAt": "2026-12-27T01:28:28.661Z"
+  },
+  {
     "id": "iwatsuki-2026-10",
     "centerId": "iwatsuki",
     "month": "2026-10",
@@ -956,6 +1002,52 @@
       }
     ],
     "extractedAt": "2026-11-27T01:35:16.317Z"
+  },
+  {
+    "id": "minuma-2027-01",
+    "centerId": "minuma",
+    "month": "2027-01",
+    "pdfUrl": "https://www.sainoko.net/minuma/pdf/202701minuma.pdf",
+    "fetchedAt": "2026-12-23T00:00:00Z",
+    "sha256": "5aaa5f7e3a42575a9901fbcbca1b6e3c9828c077bc4b342bd30cadca158dc921",
+    "closures": [
+      {
+        "date": "2027-01-01",
+        "scope": "all-day",
+        "quote": "年末年始のお休み"
+      },
+      {
+        "date": "2027-01-02",
+        "scope": "all-day",
+        "quote": "年末年始のお休み"
+      },
+      {
+        "date": "2027-01-03",
+        "scope": "all-day",
+        "quote": "年末年始のお休み"
+      },
+      {
+        "date": "2027-01-11",
+        "scope": "all-day",
+        "quote": "休室日（成人の日）"
+      },
+      {
+        "date": "2027-01-14",
+        "scope": "all-day",
+        "quote": "休室日"
+      },
+      {
+        "date": "2027-01-28",
+        "scope": "all-day",
+        "quote": "休室日"
+      },
+      {
+        "date": "2027-01-31",
+        "scope": "all-day",
+        "quote": "休室日"
+      }
+    ],
+    "extractedAt": "2026-12-27T01:28:28.494Z"
   },
   {
     "id": "nishi-2026-10",
@@ -2094,6 +2186,77 @@
     "extractedAt": "2026-11-27T01:35:15.426Z"
   },
   {
+    "id": "seiga-2027-01",
+    "centerId": "seiga",
+    "month": "2027-01",
+    "pdfUrl": "https://seiga.or.jp/wp-content/uploads/8a63adc2a5b0b868e80ab99d94ea4905.pdf",
+    "fetchedAt": "2026-12-24T00:00:00Z",
+    "sha256": "48251ad208d2c5cfb3c6bebc561c3c19928832e21b525df6f70cfb02a1f2e345",
+    "closures": [
+      {
+        "date": "2027-01-01",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-02",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-03",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-08",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-10",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-11",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-15",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-17",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-22",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-24",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-29",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-31",
+        "scope": "all-day",
+        "quote": "休"
+      }
+    ],
+    "extractedAt": "2026-12-27T01:28:28.577Z"
+  },
+  {
     "id": "urawa-2026-10",
     "centerId": "urawa",
     "month": "2026-10",
@@ -2542,5 +2705,76 @@
       }
     ],
     "extractedAt": "2026-11-21T13:37:56.381Z"
+  },
+  {
+    "id": "yono-2027-01",
+    "centerId": "yono",
+    "month": "2027-01",
+    "pdfUrl": "https://www.himawarikkoland.com/library/67e0faf1ee78e14239888cb6/6b2b5e2dbefc676c428757d6.pdf",
+    "fetchedAt": "2026-12-23T00:00:00Z",
+    "sha256": "3e0aa9408282f71ba4586ad74bea7133ab79589facaf9ceaf41e0d5725626813",
+    "closures": [
+      {
+        "date": "2027-01-01",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-02",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-03",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-11",
+        "scope": "all-day",
+        "quote": "成人の日"
+      },
+      {
+        "date": "2027-01-12",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-13",
+        "scope": "pm",
+        "quote": "★午後はお申込者のみとなります。"
+      },
+      {
+        "date": "2027-01-16",
+        "scope": "am",
+        "quote": "★午前はお申込者のみとなります。"
+      },
+      {
+        "date": "2027-01-17",
+        "scope": "am",
+        "quote": "★午前はお申込者のみとなります。"
+      },
+      {
+        "date": "2027-01-21",
+        "scope": "am",
+        "quote": "★午前はお申込者のみとなります。"
+      },
+      {
+        "date": "2027-01-25",
+        "scope": "all-day",
+        "quote": "定期清掃の為閉館"
+      },
+      {
+        "date": "2027-01-26",
+        "scope": "all-day",
+        "quote": "休館日"
+      },
+      {
+        "date": "2027-01-31",
+        "scope": "all-day",
+        "quote": "休館日"
+      }
+    ],
+    "extractedAt": "2026-12-27T01:28:28.414Z"
   }
 ]

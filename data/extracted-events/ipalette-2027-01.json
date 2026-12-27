@@ -1,0 +1,276 @@
+[
+  {
+    "id": "ipalette-2027-01-05-kamishibai",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-05",
+    "title": "紙芝居",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "targetAge": "小学生以下",
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  },
+  {
+    "id": "ipalette-2027-01-07-ehon",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-07",
+    "title": "絵本の読み語り",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:30",
+    "endTime": "11:00",
+    "targetAge": "小学生以下",
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  },
+  {
+    "id": "ipalette-2027-01-10-undou-1",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-10",
+    "title": "運動ってたのしいね",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "09:15",
+    "endTime": "09:55",
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-10-undou-2",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-10",
+    "title": "運動ってたのしいね",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:05",
+    "endTime": "10:50",
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-10-undou-3",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-10",
+    "title": "運動ってたのしいね",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "11:00",
+    "endTime": "11:50",
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-11-mukashi",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-11",
+    "title": "むかしあそび",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "description": "地域の方と一緒に、コマやけん玉、おはじきなどの昔遊びをしましょう。お土産あり（先着60名）",
+    "targetAge": "どなたでも（未就学児は保護者同伴）",
+    "reservationRequired": false
+  },
+  {
+    "id": "ipalette-2027-01-14-teoshiguruma",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-14",
+    "title": "手押し車であそぼう",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "09:30",
+    "endTime": "11:30",
+    "description": "30分入れ替え制。当日窓口で整理券配布",
+    "targetAge": "伝い歩きやよちよち歩きの乳幼児",
+    "capacity": 7,
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  },
+  {
+    "id": "ipalette-2027-01-16-kyukyu-1",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-16",
+    "title": "乳幼児のための救急講習会",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "09:30",
+    "endTime": "10:15",
+    "description": "AED操作や心肺蘇生、気道異物除去など。申込：1/5（火）～定員に達する迄。電話または窓口",
+    "targetAge": "乳幼児の保護者（子の同伴可）",
+    "capacity": 6,
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-16-kyukyu-2",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-16",
+    "title": "乳幼児のための救急講習会",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:30",
+    "endTime": "11:15",
+    "description": "AED操作や心肺蘇生、気道異物除去など。申込：1/5（火）～定員に達する迄。電話または窓口",
+    "targetAge": "乳幼児の保護者（子の同伴可）",
+    "capacity": 6,
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-16-kyukyu-3",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-16",
+    "title": "乳幼児のための救急講習会",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "11:30",
+    "endTime": "12:15",
+    "description": "AED操作や心肺蘇生、気道異物除去など。申込：1/5（火）～定員に達する迄。電話または窓口",
+    "targetAge": "乳幼児の保護者（子の同伴可）",
+    "capacity": 6,
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-16-asobi",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-16",
+    "title": "あそびひろば",
+    "kind": "hiroba",
+    "origin": "extracted",
+    "startTime": "13:30",
+    "endTime": "16:00",
+    "description": "バランス遊びや運動遊びをしましょう。申込不要（自由参加）",
+    "targetAge": "幼児と保護者",
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  },
+  {
+    "id": "ipalette-2027-01-17-baby-undou",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-17",
+    "title": "ベビーとパパ・ママ運動教室",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "description": "親子でふれあいを楽しみながら、体を動かしてみませんか？申込：1/5（火）～定員に達する迄",
+    "targetAge": "1歳前後(よちよち歩き)～2歳児と保護者",
+    "capacity": 15,
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-19-kamishibai",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-19",
+    "title": "紙芝居",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "14:30",
+    "endTime": "15:00",
+    "targetAge": "小学生以下",
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  },
+  {
+    "id": "ipalette-2027-01-21-ehon",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-21",
+    "title": "絵本の読み語り",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "14:30",
+    "endTime": "15:00",
+    "targetAge": "小学生以下",
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  },
+  {
+    "id": "ipalette-2027-01-22-gohan",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-22",
+    "title": "あいぱれっとごはん",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "17:30",
+    "endTime": "19:00",
+    "description": "地域の方手作りの豚汁・おにぎり。費用：20歳以上100円、20歳未満無料。申込：1/8（金）～定員に達する迄。アレルギー対応はしていません。",
+    "targetAge": "どなたでも（小学生以下は保護者同伴）",
+    "capacity": 30,
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-24-toy-hospital",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-24",
+    "title": "おもちゃの病院",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "description": "ご家庭のおもちゃの修理。部品代（500円程度）がかかる場合があります。おもちゃの状態によっては修理できない場合があります。",
+    "targetAge": "ご家庭のおもちゃの修理希望者",
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  },
+  {
+    "id": "ipalette-2027-01-26-salon",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-26",
+    "title": "子育て応援サロン ～浦和区へようこそ！～",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "description": "初めての子育て中の方や浦和区に来て間もない方を対象に、グループトークやふれあい遊び、地域の情報提供。申込：1/4（月）～1/18（月）定員に達する迄。共催：さいたま市浦和区役所支援課",
+    "targetAge": "0～2歳児と保護者",
+    "capacity": 15,
+    "reservationRequired": true
+  },
+  {
+    "id": "ipalette-2027-01-28-teoshiguruma",
+    "centerId": "ipalette",
+    "sourceDocumentId": "ipalette-2027-01",
+    "date": "2027-01-28",
+    "title": "手押し車であそぼう",
+    "kind": "event",
+    "origin": "extracted",
+    "startTime": "09:30",
+    "endTime": "11:30",
+    "description": "30分入れ替え制。当日窓口で整理券配布",
+    "targetAge": "伝い歩きやよちよち歩きの乳幼児",
+    "capacity": 7,
+    "reservationRequired": false,
+    "tags": [
+      "定期開催"
+    ]
+  }
+]
