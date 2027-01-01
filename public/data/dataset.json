@@ -3271,6 +3271,112 @@
         }
       ],
       "extractedAt": "2026-12-27T01:28:28.661Z"
+    },
+    {
+      "id": "hinadori-2027-01",
+      "centerId": "hinadori",
+      "month": "2027-01",
+      "pdfUrl": "https://hinadori.ed.jp/wp-content/uploads/2026/12/be986f9322721f434012f4dbb6d53625.pdf",
+      "fetchedAt": "2027-01-01T01:59:00Z",
+      "sha256": "114b3a79f88537cdb1566da7802a7c19839a8850debc9e478107fb8ef75b298f",
+      "closures": [
+        {
+          "date": "2027-01-01",
+          "scope": "all-day",
+          "quote": "元旦"
+        },
+        {
+          "date": "2027-01-02",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-03",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-04",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-05",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-09",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-10",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-11",
+          "scope": "all-day",
+          "quote": "成人の日"
+        },
+        {
+          "date": "2027-01-12",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-14",
+          "scope": "all-day",
+          "quote": "ひばり"
+        },
+        {
+          "date": "2027-01-16",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-17",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-18",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-21",
+          "scope": "all-day",
+          "quote": "ひばり"
+        },
+        {
+          "date": "2027-01-23",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-24",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-25",
+          "scope": "all-day",
+          "quote": "休"
+        },
+        {
+          "date": "2027-01-28",
+          "scope": "all-day",
+          "quote": "ひばり"
+        },
+        {
+          "date": "2027-01-31",
+          "scope": "all-day",
+          "quote": "休"
+        }
+      ],
+      "extractedAt": "2027-01-01T02:01:16.479Z"
     }
   ],
   "events": [
@@ -18252,6 +18358,20 @@
       "origin": "regular-hours"
     },
     {
+      "id": "hinadori-2027-01-06-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-06",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "iwatsuki-2027-01-06-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2027-01",
@@ -18473,6 +18593,20 @@
       "origin": "regular-hours"
     },
     {
+      "id": "hinadori-2027-01-07-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-07",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "ipalette-2027-01-07-ehon",
       "centerId": "ipalette",
       "sourceDocumentId": "ipalette-2027-01",
@@ -18674,6 +18808,20 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2027-01-08-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-08",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
     },
     {
       "id": "ipalette-2027-01-08-regular-hiroba",
@@ -19283,6 +19431,20 @@
       "targetAge": "０・１・２歳のお子さんと保護者"
     },
     {
+      "id": "hinadori-2027-01-13-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-13",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "iwatsuki-2027-01-13-hiroba",
       "centerId": "iwatsuki",
       "sourceDocumentId": "iwatsuki-2027-01",
@@ -19661,6 +19823,20 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2027-01-15-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-15",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
     },
     {
       "id": "ipalette-2027-01-15-regular-hiroba",
@@ -20397,6 +20573,20 @@
       "origin": "regular-hours"
     },
     {
+      "id": "hinadori-2027-01-19-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-19",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "ipalette-2027-01-19-kamishibai",
       "centerId": "ipalette",
       "sourceDocumentId": "ipalette-2027-01",
@@ -20568,6 +20758,20 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2027-01-20-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-20",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
     },
     {
       "id": "iwatsuki-2027-01-20-fureai",
@@ -20971,6 +21175,20 @@
       "reservationRequired": false,
       "kind": "hiroba",
       "origin": "regular-hours"
+    },
+    {
+      "id": "hinadori-2027-01-22-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-22",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
     },
     {
       "id": "ipalette-2027-01-22-gohan",
@@ -21647,6 +21865,20 @@
       "reservationRequired": false
     },
     {
+      "id": "hinadori-2027-01-26-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-26",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "ipalette-2027-01-26-regular-hiroba",
       "centerId": "ipalette",
       "sourceDocumentId": "ipalette-2027-01",
@@ -21812,6 +22044,20 @@
       "kind": "hiroba",
       "origin": "regular-hours",
       "targetAge": "０・１・２歳のお子さんと保護者"
+    },
+    {
+      "id": "hinadori-2027-01-27-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-27",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
     },
     {
       "id": "iwatsuki-2027-01-27-birthday",
@@ -22226,6 +22472,21 @@
       "reservationRequired": false
     },
     {
+      "id": "hinadori-2027-01-29-oyako-kyoshitsu",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-29",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "title": "1・2歳児対象 親子教室 給食体験会",
+      "description": "支援室での自由遊び、在園児との交流会、給食体験会（大人1食分程度を提供）。アレルギーのあるお子さんの申し込みはご遠慮ください。申し込み開始：1月12日（火）9：00～",
+      "targetAge": "2023年4月2日～2025年4月1日生まれ",
+      "reservationRequired": true,
+      "kind": "event",
+      "origin": "extracted",
+      "location": "ひなどり幼稚園支援ROOM"
+    },
+    {
       "id": "ipalette-2027-01-29-regular-hiroba",
       "centerId": "ipalette",
       "sourceDocumentId": "ipalette-2027-01",
@@ -22487,6 +22748,20 @@
       "reservationRequired": false
     },
     {
+      "id": "hinadori-2027-01-30-hiroba",
+      "centerId": "hinadori",
+      "sourceDocumentId": "hinadori-2027-01",
+      "date": "2027-01-30",
+      "startTime": "09:00",
+      "endTime": "12:20",
+      "title": "子育て広場",
+      "description": "予約制 OPEN 好きな時間で入退室ができます。譲り合ってご利用ください。",
+      "targetAge": "生後6週～未就園のお子さまと保護者様",
+      "reservationRequired": true,
+      "kind": "hiroba",
+      "origin": "extracted"
+    },
+    {
       "id": "ipalette-2027-01-30-regular-hiroba",
       "centerId": "ipalette",
       "sourceDocumentId": "ipalette-2027-01",
@@ -22688,6 +22963,6 @@
       "targetAge": "乳幼児親子"
     }
   ],
-  "generatedAt": "2026-12-27T01:35:18.080Z",
+  "generatedAt": "2027-01-01T02:01:18.457Z",
   "version": "1.0.0"
 }
