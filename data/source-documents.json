@@ -263,6 +263,112 @@
     "extractedAt": "2026-11-27T01:35:14.853Z"
   },
   {
+    "id": "hinadori-2027-01",
+    "centerId": "hinadori",
+    "month": "2027-01",
+    "pdfUrl": "https://hinadori.ed.jp/wp-content/uploads/2026/12/be986f9322721f434012f4dbb6d53625.pdf",
+    "fetchedAt": "2027-01-01T01:59:00Z",
+    "sha256": "114b3a79f88537cdb1566da7802a7c19839a8850debc9e478107fb8ef75b298f",
+    "closures": [
+      {
+        "date": "2027-01-01",
+        "scope": "all-day",
+        "quote": "元旦"
+      },
+      {
+        "date": "2027-01-02",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-03",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-04",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-05",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-09",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-10",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-11",
+        "scope": "all-day",
+        "quote": "成人の日"
+      },
+      {
+        "date": "2027-01-12",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-14",
+        "scope": "all-day",
+        "quote": "ひばり"
+      },
+      {
+        "date": "2027-01-16",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-17",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-18",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-21",
+        "scope": "all-day",
+        "quote": "ひばり"
+      },
+      {
+        "date": "2027-01-23",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-24",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-25",
+        "scope": "all-day",
+        "quote": "休"
+      },
+      {
+        "date": "2027-01-28",
+        "scope": "all-day",
+        "quote": "ひばり"
+      },
+      {
+        "date": "2027-01-31",
+        "scope": "all-day",
+        "quote": "休"
+      }
+    ],
+    "extractedAt": "2027-01-01T02:01:16.479Z"
+  },
+  {
     "id": "ipalette-2026-11",
     "centerId": "ipalette",
     "month": "2026-11",
