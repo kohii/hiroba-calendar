@@ -1,11 +1,12 @@
 ---
-import AppShell from '../layouts/AppShell.astro';
+import AppShell from "../layouts/AppShell.astro";
 
-const title = 'ひろばカレンダー｜さいたま市 子育て支援センターの予定';
-const description = 'さいたま市の子育て支援センターのひろばとイベントの予定を、日付や施設ごとに確認できます';
+const title = "ひろばカレンダー｜さいたま市 子育て支援センターの予定";
+const description =
+  "さいたま市の子育て支援センターのひろばとイベントの予定を、日付や施設ごとに確認できます";
 
 // Get current year in Asia/Tokyo timezone for copyright
-const year = new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo', year: 'numeric' });
+const year = new Date().toLocaleString("en-US", { timeZone: "Asia/Tokyo", year: "numeric" });
 ---
 
 <AppShell title={title} description={description}>
@@ -15,14 +16,18 @@ const year = new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo', year: 
 
   <footer class="footer">
     <p>非公式のサイトです。最新の情報は各施設の予定表でご確認ください。</p>
-    <a href="about" class="footer-about-link">このサイトについて ›</a>
+    <a href="about" class="footer-about-link">
+      このサイトについて ›
+    </a>
   </footer>
 
   <dialog id="centers-dialog" class="sheet" aria-labelledby="centers-dialog-title">
     <form method="dialog" class="sheet-inner">
       <div class="sheet-head">
         <h2 id="centers-dialog-title">表示する施設</h2>
-        <button class="primary-button" value="done">完了</button>
+        <button class="primary-button" value="done">
+          完了
+        </button>
       </div>
       <p class="sheet-lead">よく行く施設を選ぶと、予定の画面にはその施設だけが表示されます</p>
       <ul class="dialog-list"></ul>
